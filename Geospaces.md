@@ -5,7 +5,6 @@ Channel: `/PublicBus`
 | GEOSPACE | Country | City | Description |
 |----------|---------|------|-------------|
 |`/in/delhi` |India    | Delhi|  |
-|`/in/haryana/gurugram` | India | Gurugram | |
 | `/in/mp/indore` | India | Indore | |
 | `/in/karnataka/mysore` | India | Mysore | |
 |||||
