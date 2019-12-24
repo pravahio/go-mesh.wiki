@@ -150,4 +150,4 @@ Channel: `/FlightData`
 | `/in/warangal` | India |  |  | 
 
 Output: `FeedMessage` as defined in Flight Data.
-**Note: ** *Data ingress frequency varies geospace to geospce. Ex: You might get data in every 15 sec from Delhi airport but every one hour from Tezpur*
+**Note: ** *Data ingress frequency varies geospace to geospace. Ex: You might get data in every 15 sec from Delhi airport but every one hour from Tezpur*
