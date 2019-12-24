@@ -1,4 +1,4 @@
-## GTFS-Realtime [*VehiclePosition*]
+## Public Bus Locations
 
 Channel: `/PublicBus`
 
