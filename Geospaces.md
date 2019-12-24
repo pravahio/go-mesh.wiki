@@ -32,3 +32,16 @@ Channel: `/AirQuality`
 Output: `FeedMessage` as defined in [Air Quality Standard](https://github.com/pravahio/mesh-air-quality/blob/master/air-quality.proto) format.
 
 Example: [Readme](https://github.com/pravahio/mesh-air-quality/blob/master/README.md)
+
+
+## Solar Power Production
+
+Channel: `/SolarPowerProduction`
+
+| GEOSPACE | Country | Region | Description |
+|----------|---------|------|-------------|
+|`/in/delhi` |India    | NCR|  |
+
+Output: `FeedMessage` as defined in [Solar Power Standard](https://github.com/pravahio/mesh-solar-production/blob/master/solar-production.proto) format.
+
+Example: [Subscriber](https://github.com/pravahio/mesh-solar-production/blob/master/py/example_subscriber.py) and [Publisher](https://github.com/pravahio/mesh-solar-production/blob/master/py/example_publish.py)
