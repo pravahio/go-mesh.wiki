@@ -40,7 +40,7 @@ Channel: `/SolarPowerProduction`
 
 | GEOSPACE | Country | Region | Description |
 |----------|---------|------|-------------|
-|`/in/delhi` |India    | NCR|  |
+|`/in/delhi` |India    | Delhi|  |
 
 Output: `FeedMessage` as defined in [Solar Power Standard](https://github.com/pravahio/mesh-solar-production/blob/master/solar-production.proto) format.
 
