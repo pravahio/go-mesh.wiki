@@ -8,6 +8,7 @@ Channel: `/PublicBus`
 | `/in/mp/indore` | India | Indore | |
 | `/in/karnataka/mysore` | India | Mysore | |
 |||||
+|`/in/maharastra/pune`|India|Pune||
 |`/us/oregon/portland` | US | Portland ||
 |`/us/kentucky/louisville` | US | Louisville ||
 |`/us/massachusetts/bostonMetro` | US | Massachusetts ||
