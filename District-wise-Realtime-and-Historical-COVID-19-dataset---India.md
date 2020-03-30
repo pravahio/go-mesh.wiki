@@ -1,6 +1,6 @@
 # Getting real-time and historical district level COVID-19 data for India
 
-The data follows [/Covid19District](https://github.com/pravahio/protocols/blob/covid/protocols/health/Covid19District.proto) data sharing standard.
+The data follows [/Covid19District](https://github.com/pravahio/protocols/blob/covid/protocols/health/Covid19District.proto) data sharing standard. Go through the data format to know more about the data points that are available.
 
 
 Free API Key: `1cDpdkE2Qvq26OvUAxkXswmHcXEPUBS6Wcig6ERQvPrQ`
