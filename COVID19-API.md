@@ -2,6 +2,8 @@
 
 The data follows [/Covid19District](https://github.com/pravahio/protocols/blob/covid/protocols/health/Covid19District.proto) data sharing standard. Go through the data format to know more about the data points that are available. **Patient data is not available**
 
+JSON map for state code to name can be found [here](https://gist.github.com/upperwal/fbc4f898fed9c34c5df869066d63b313).
+
 
 Free API Key: `1cDpdkE2Qvq26OvUAxkXswmHcXEPUBS6Wcig6ERQvPrQ`
 
