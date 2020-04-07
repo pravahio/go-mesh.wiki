@@ -1,5 +1,11 @@
 | Name | Category | Source | Region | Dataset Link |
 |------|----------|--------|--------|--------------|
-| Karnataka Health Facilities | Health | KGIS | Karnataka | [Dataset](https://github.com/planemad/india_health_facilities/blob/master/map/karnataka_health_facilities_kgis.geojson) <br> [Actual Source](https://kgis.ksrsac.in/kgis/WebAPI.aspx) | 
+| Karnataka Health Facilities | Health | [KGIS](https://kgis.ksrsac.in/kgis/WebAPI.aspx) | Karnataka | [Dataset](https://github.com/planemad/india_health_facilities/blob/master/map/karnataka_health_facilities_kgis.geojson) <br> | 
+| Nearby Police Stations | Emergency | [KGIS](https://kgis.ksrsac.in/kgis/WebAPI.aspx#second) | Karnataka | [Dataset](https://kgis.ksrsac.in/kgis/WebAPI.aspx#second) 
 |Operational Grocery Shops|Food|iChangeMyCity| Bangalore | [Dataset](https://www.ichangemycity.com/landing/operational_grocery_shops_bengaluru) |
-| COVID19 Real-time data stream | Stats | MoHFW | India, All the states and district level data | [Dataset](https://github.com/pravahio/go-mesh/wiki/COVID19-API)<br>[Actual Source](https://mohfw.gov.in)
+| COVID-19 Real-time data stream | Stats | [MoHFW](https://mohfw.gov.in) | India, All the states and district level data | [Dataset](https://github.com/pravahio/go-mesh/wiki/COVID19-API) |
+| COVID-19 Hospitals and Patient Tracking | Health | [Karnataka State Remote Sensing Applications Centre](https://www.ksrsac.in/web/) | Bangalore | [Dataset](https://kgis.ksrsac.in/kgismaps1/rest/services/Health/Covid/MapServer) |
+| COVID-19 Hospitals and Patient Tracking | Health | [Karnataka State Remote Sensing Applications Centre](https://www.ksrsac.in/web/) | Karnataka and Jharkhand | [Dataset](https://kgis.ksrsac.in/kgismaps1/rest/services/Health/Covid_4326/MapServer) | 
+| Karnataka District Wise COVID-19 Daily Data (Positive, Isolated, Discharged, Deaths, Active Cases, Today's Admission, Today's Discharge) | Health |  [Karnataka State Remote Sensing Applications Centre](https://www.ksrsac.in/web/) | Karnataka |  [Dataset](https://kgis.ksrsac.in/kgismaps1/rest/services/Health/DistrictWiseCoronaDailyData/MapServer) |
+| COVID-19 Travel History Data | Travel | [Karnataka State Remote Sensing Applications Centre](https://www.ksrsac.in/web/) | Karnataka |  [Dataset](https://kgis.ksrsac.in/kgismaps1/rest/services/Health/passenger_21k_4326/MapServer) |
+| COVID-19 Travel History Data 2 | Travel | [Karnataka State Remote Sensing Applications Centre](https://www.ksrsac.in/web/) | Karnataka |  [Dataset](https://www.arcgis.com/home/webmap/viewer.html?url=https%3A%2F%2Fkgis.ksrsac.in%2Fkgismaps1%2Frest%2Fservices%2FHealth%2Fpassenger_35k_4326%2FMapServer&source=sd) |
