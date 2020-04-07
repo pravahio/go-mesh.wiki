@@ -1,6 +1,6 @@
 | Name | Category | Source | Region | Dataset Link |
 |------|----------|--------|--------|--------------|
-| Karnataka Health Facilities | Health | [KGIS](https://kgis.ksrsac.in/kgis/WebAPI.aspx) | Karnataka | [Dataset](https://github.com/planemad/india_health_facilities/blob/master/map/karnataka_health_facilities_kgis.geojson) <br> | 
+| Karnataka Health Facilities | Health | [KGIS](https://kgis.ksrsac.in/kgis/WebAPI.aspx) <br> [Map](http://kgis.ksrsac.in/healthgis/?un=&pwd=%20&saltfromportal=) | Karnataka | [Dataset](https://github.com/planemad/india_health_facilities/blob/master/map/karnataka_health_facilities_kgis.geojson) <br> | 
 | Nearby Police Stations | Emergency | [KGIS](https://kgis.ksrsac.in/kgis/WebAPI.aspx#second) | Karnataka | [Dataset](https://kgis.ksrsac.in/kgis/WebAPI.aspx#second) 
 |Operational Grocery Shops|Food|iChangeMyCity| Bangalore | [Dataset](https://www.ichangemycity.com/landing/operational_grocery_shops_bengaluru) |
 | COVID-19 Real-time data stream | Stats | [MoHFW](https://mohfw.gov.in) | India, All the states and district level data | [Dataset](https://github.com/pravahio/go-mesh/wiki/COVID19-API) |
