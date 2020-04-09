@@ -1,6 +1,6 @@
 Getting COVID-19 data through REST API
 
-### **Support us by starring this repo**
+#### **Support us by starring this repo**
 
 ### 1. Request an Access Token
 
