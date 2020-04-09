@@ -19,7 +19,7 @@ Response:
 
 **Note:** Generated `authentication_token` is valid for an hour so it can be used multiple times to fetch the data before it expires.
 
-### 2. Get the latest data
+### 2.1. Get the latest data
 
 ```
 Request:
@@ -59,7 +59,7 @@ Response: {
 }
 ```
 
-### 2. Query the data
+### 2.2. Query the data
 
 ```
 Request:
