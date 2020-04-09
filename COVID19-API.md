@@ -8,6 +8,8 @@ JSON map for state code to name can be found [here](https://gist.github.com/uppe
 
 Free API Key: `1cDpdkE2Qvq26OvUAxkXswmHcXEPUBS6Wcig6ERQvPrQ`
 
+### **Support us by starring this repo**
+
 ## Getting historical data
 ```py
 # Historical data
