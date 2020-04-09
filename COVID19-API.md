@@ -4,6 +4,7 @@ The data follows [/Covid19District](https://github.com/pravahio/protocols/blob/c
 
 JSON map for state code to name can be found [here](https://gist.github.com/upperwal/fbc4f898fed9c34c5df869066d63b313).
 
+**Using the REST APIs directly:** [Use this guide](https://github.com/pravahio/go-mesh/wiki/COVID-19-REST-APIs)
 
 Free API Key: `1cDpdkE2Qvq26OvUAxkXswmHcXEPUBS6Wcig6ERQvPrQ`
 
