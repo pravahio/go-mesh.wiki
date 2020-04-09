@@ -1,6 +1,6 @@
 Getting COVID-19 data through REST API
 
-**Using the REST APIs directly:** [Use this guide](https://github.com/pravahio/go-mesh/wiki/COVID-19-REST-APIs)
+### **Support us by starring this repo**
 
 ### 1. Request an Access Token
 
