@@ -1,5 +1,7 @@
 This standard helps in collecting static and real-time data from the hospitals. One can use it to collect data points like `Details`, `Infrastructure`, `Staff` and `Equipment` of a hospital.
 
+Data standard can also be found here: [/HospitalCapacity](https://github.com/pravahio/protocols/blob/covid/protocols/health/HospitalCapacity.proto)
+
 ```proto
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
