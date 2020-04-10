@@ -23,7 +23,7 @@ Response:
 
 ```
 Request:
-POST api.datalake.pravah.io:4000/latest
+POST https://api.datalake.pravah.io:4000/latest
 BODY: {
 	"channel": "/Covid19District",
 	"access_token": <ACCESS_TOKEN>
@@ -63,7 +63,7 @@ Response: {
 
 ```
 Request:
-POST api.datalake.pravah.io:4000/get
+POST https://api.datalake.pravah.io:4000/get
 BODY: {
 	"channel": "/Covid19District",
 	"access_token": <ACCESS_TOKEN>,
