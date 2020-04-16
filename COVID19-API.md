@@ -10,7 +10,7 @@ JSON map for state code to name can be found [here](https://gist.github.com/uppe
 
 Free API Key: `1cDpdkE2Qvq26OvUAxkXswmHcXEPUBS6Wcig6ERQvPrQ`
 
-**Note:** Sum of district data might not match with the state as district and state data is updated separately on MoHFW's website. Treat this as a snapshot of the data as it is available on the Ministry's website. As per the observations, state data is updated frequently (at least twice each day) and should be taken as the ground truth.
+**Note:** Sum of district data might not match with the state as district and state data is updated separately on MoHFW's website and district data is obtained from resp. dashboards. Treat this as a snapshot of the data as it is available on the Ministry's and state govt's website. As per the observations, state data is updated frequently (at least twice each day) and should be taken as the ground truth.
 
 #### **Support us by starring this repo**
 
