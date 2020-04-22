@@ -74,2500 +74,3474 @@ for m, c in feed:
 ## Example Data
 ```json
 {
-    "_id": {
-        "$oid": "5e9814260bebaa8250db9155"
-    },
-    "geospace": "/in",
-    "item": {
-        "header": {
-            "version": "0.0.1",
-            "timestamp": "1587024934",
-            "provider": {
-                "name": "scrapper"
-            }
-        },
-        "countries": [
+   "header":{
+      "timestamp":1587568251,
+      "provider":{
+         "name":"scrapper"
+      }
+   },
+   "countries":[
+      {
+         "code":"IN",
+         "stats":{
+            "totalPositiveCases":20471,
+            "activePositiveCases":15859,
+            "curedCases":3959,
+            "deathCases":652,
+            "otherCases":1
+         },
+         "states":[
             {
-                "code": "IN",
-                "stats": {
-                    "totalPositiveCases": 12380,
-                    "activePositiveCases": 10477,
-                    "curedCases": 1488,
-                    "deathCases": 414,
-                    "otherCases": 1
-                },
-                "states": [
-                    {
-                        "code": "IN-AN",
-                        "stats": {
-                            "activePositiveCases": 1,
-                            "curedCases": 10,
-                            "totalPositiveCases": 11
-                        },
-                        "districts": [
-                            {
-                                "code": "south andaman",
-                                "stats": {
-                                    "activePositiveCases": 11
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-AP",
-                        "stats": {
-                            "totalPositiveCases": 525,
-                            "activePositiveCases": 491,
-                            "curedCases": 20,
-                            "deathCases": 14
-                        },
-                        "districts": [
-                            {
-                                "code": "anantapur",
-                                "stats": {
-                                    "activePositiveCases": 13
-                                }
-                            },
-                            {
-                                "code": "chittoor",
-                                "stats": {
-                                    "activePositiveCases": 19
-                                }
-                            },
-                            {
-                                "code": "east godavari",
-                                "stats": {
-                                    "activePositiveCases": 12
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 51
-                                },
-                                "code": "guntur"
-                            },
-                            {
-                                "code": "kadapa",
-                                "stats": {
-                                    "activePositiveCases": 30
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 35
-                                },
-                                "code": "krishna"
-                            },
-                            {
-                                "code": "kurnool",
-                                "stats": {
-                                    "activePositiveCases": 75
-                                }
-                            },
-                            {
-                                "code": "nellore",
-                                "stats": {
-                                    "activePositiveCases": 48
-                                }
-                            },
-                            {
-                                "code": "prakasam",
-                                "stats": {
-                                    "activePositiveCases": 38
-                                }
-                            },
-                            {
-                                "code": "visakhapatnam",
-                                "stats": {
-                                    "activePositiveCases": 20
-                                }
-                            },
-                            {
-                                "code": "west godavari",
-                                "stats": {
-                                    "activePositiveCases": 22
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-AR",
-                        "stats": {
-                            "totalPositiveCases": 1,
-                            "activePositiveCases": 1
-                        },
-                        "districts": [
-                            {
-                                "code": "lohit",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-AS",
-                        "stats": {
-                            "totalPositiveCases": 33,
-                            "activePositiveCases": 32,
-                            "deathCases": 1
-                        },
-                        "districts": [
-                            {
-                                "code": "cachar",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "dhubri",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "goalpara",
-                                "stats": {
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "code": "golaghat",
-                                "stats": {
-                                    "activePositiveCases": 9
-                                }
-                            },
-                            {
-                                "code": "hailakandi",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "kamrup",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "kamrup metro",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "karimganj",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "lakhimpur",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "marigaon",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "code": "nalbari",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 1
-                                },
-                                "code": "s mancachar"
-                            }
-                        ]
-                    },
-                    {
-                        "districts": [
-                            {
-                                "code": "begusarai",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 1
-                                },
-                                "code": "bhagalpur"
-                            },
-                            {
-                                "code": "gaya",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "code": "gopalganj",
-                                "stats": {
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 1
-                                },
-                                "code": "lakhisarai"
-                            },
-                            {
-                                "code": "munger",
-                                "stats": {
-                                    "activePositiveCases": 8
-                                }
-                            },
-                            {
-                                "code": "nalanda",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 1
-                                },
-                                "code": "nawada"
-                            },
-                            {
-                                "code": "patna",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "code": "saran",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 29
-                                },
-                                "code": "siwan"
-                            }
-                        ],
-                        "code": "IN-BR",
-                        "stats": {
-                            "totalPositiveCases": 70,
-                            "activePositiveCases": 40,
-                            "curedCases": 29,
-                            "deathCases": 1
-                        }
-                    },
-                    {
-                        "code": "IN-CH",
-                        "stats": {
-                            "activePositiveCases": 14,
-                            "curedCases": 7,
-                            "totalPositiveCases": 21
-                        },
-                        "districts": [
-                            {
-                                "code": "chandigarh",
-                                "stats": {
-                                    "activePositiveCases": 18
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-CT",
-                        "stats": {
-                            "totalPositiveCases": 33,
-                            "activePositiveCases": 16,
-                            "curedCases": 17
-                        },
-                        "districts": [
-                            {
-                                "code": "bilaspur",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "durg",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "korba",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "raipur",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "code": "rajnandgaon",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-DL",
-                        "stats": {
-                            "deathCases": 32,
-                            "totalPositiveCases": 1578,
-                            "activePositiveCases": 1506,
-                            "curedCases": 40
-                        },
-                        "districts": [
-                            {
-                                "code": "central delhi",
-                                "stats": {
-                                    "activePositiveCases": 19
-                                }
-                            },
-                            {
-                                "code": "east delhi",
-                                "stats": {
-                                    "activePositiveCases": 17
-                                }
-                            },
-                            {
-                                "code": "new delhi",
-                                "stats": {
-                                    "activePositiveCases": 17
-                                }
-                            },
-                            {
-                                "code": "north delhi",
-                                "stats": {
-                                    "activePositiveCases": 21
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 12
-                                },
-                                "code": "north east delhi"
-                            },
-                            {
-                                "code": "north west delhi",
-                                "stats": {
-                                    "activePositiveCases": 12
-                                }
-                            },
-                            {
-                                "code": "shahadara",
-                                "stats": {
-                                    "activePositiveCases": 26
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 332
-                                },
-                                "code": "south delhi"
-                            },
-                            {
-                                "code": "south east",
-                                "stats": {
-                                    "activePositiveCases": 26
-                                }
-                            },
-                            {
-                                "code": "south west delhi",
-                                "stats": {
-                                    "activePositiveCases": 16
-                                }
-                            },
-                            {
-                                "code": "west delhi",
-                                "stats": {
-                                    "activePositiveCases": 25
-                                }
-                            },
-                            {
-                                "code": "unknown",
-                                "stats": {
-                                    "activePositiveCases": 375
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-GA",
-                        "stats": {
-                            "totalPositiveCases": 7,
-                            "activePositiveCases": 2,
-                            "curedCases": 5
-                        },
-                        "districts": [
-                            {
-                                "code": "north goa",
-                                "stats": {
-                                    "activePositiveCases": 6
-                                }
-                            },
-                            {
-                                "code": "south goa",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-GJ",
-                        "stats": {
-                            "deathCases": 33,
-                            "totalPositiveCases": 766,
-                            "activePositiveCases": 669,
-                            "curedCases": 64
-                        },
-                        "districts": [
-                            {
-                                "code": "ahmedabad",
-                                "stats": {
-                                    "activePositiveCases": 134
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 2
-                                },
-                                "code": "anand"
-                            },
-                            {
-                                "code": "bhavnagar",
-                                "stats": {
-                                    "activePositiveCases": 18
-                                }
-                            },
-                            {
-                                "code": "chhota udepur",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "dahod",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "gandhi nagar",
-                                "stats": {
-                                    "activePositiveCases": 13
-                                }
-                            },
-                            {
-                                "code": "gir somnath",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "jamnagar",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "kutch",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "mahesana",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "morbi",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "panchmahal",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "patan",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "code": "porbandar",
-                                "stats": {
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 11
-                                },
-                                "code": "rajkot"
-                            },
-                            {
-                                "code": "sabarkantha",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "surat",
-                                "stats": {
-                                    "activePositiveCases": 24
-                                }
-                            },
-                            {
-                                "code": "vadodara",
-                                "stats": {
-                                    "activePositiveCases": 18
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-HR",
-                        "stats": {
-                            "totalPositiveCases": 205,
-                            "activePositiveCases": 159,
-                            "curedCases": 43,
-                            "deathCases": 3
-                        },
-                        "districts": [
-                            {
-                                "code": "ambala",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "code": "bhiwani",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "charkhi dadri",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "faridabad",
-                                "stats": {
-                                    "activePositiveCases": 28
-                                }
-                            },
-                            {
-                                "code": "fatehabad",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "gurgaon",
-                                "stats": {
-                                    "activePositiveCases": 32
-                                }
-                            },
-                            {
-                                "code": "hissar",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "jind",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 2
-                                },
-                                "code": "kaithal"
-                            },
-                            {
-                                "code": "karnal",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "code": "nuh",
-                                "stats": {
-                                    "activePositiveCases": 38
-                                }
-                            },
-                            {
-                                "code": "palwal",
-                                "stats": {
-                                    "activePositiveCases": 28
-                                }
-                            },
-                            {
-                                "code": "panchkula",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 4
-                                },
-                                "code": "panipat"
-                            },
-                            {
-                                "code": "rohtak",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "sirsa",
-                                "stats": {
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "code": "sonepat",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "unknown",
-                                "stats": {
-                                    "activePositiveCases": 14
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-HP",
-                        "stats": {
-                            "deathCases": 1,
-                            "totalPositiveCases": 35,
-                            "activePositiveCases": 18,
-                            "curedCases": 16
-                        },
-                        "districts": [
-                            {
-                                "stats": {
-                                    "activePositiveCases": 4
-                                },
-                                "code": "chamba"
-                            },
-                            {
-                                "code": "kangra",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "code": "sirmaur",
-                                "stats": {
-                                    "activePositiveCases": 7
-                                }
-                            },
-                            {
-                                "code": "solan",
-                                "stats": {
-                                    "activePositiveCases": 7
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 6
-                                },
-                                "code": "una"
-                            }
-                        ]
-                    },
-                    {
-                        "districts": [
-                            {
-                                "code": "badgam",
-                                "stats": {
-                                    "activePositiveCases": 10
-                                }
-                            },
-                            {
-                                "code": "bandipora",
-                                "stats": {
-                                    "activePositiveCases": 36
-                                }
-                            },
-                            {
-                                "code": "baramulla",
-                                "stats": {
-                                    "activePositiveCases": 25
-                                }
-                            },
-                            {
-                                "code": "ganderbal",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "jammu",
-                                "stats": {
-                                    "activePositiveCases": 18
-                                }
-                            },
-                            {
-                                "code": "kulgam",
-                                "stats": {
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "code": "kupwara",
-                                "stats": {
-                                    "activePositiveCases": 8
-                                }
-                            },
-                            {
-                                "code": "pulwama",
-                                "stats": {
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "code": "rajouri",
-                                "stats": {
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "code": "shopian",
-                                "stats": {
-                                    "activePositiveCases": 13
-                                }
-                            },
-                            {
-                                "code": "srinagar",
-                                "stats": {
-                                    "activePositiveCases": 50
-                                }
-                            },
-                            {
-                                "code": "udhampur",
-                                "stats": {
-                                    "activePositiveCases": 11
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 2
-                                },
-                                "code": "unknown"
-                            }
-                        ],
-                        "code": "IN-JK",
-                        "stats": {
-                            "totalPositiveCases": 300,
-                            "activePositiveCases": 260,
-                            "curedCases": 36,
-                            "deathCases": 4
-                        }
-                    },
-                    {
-                        "code": "IN-JH",
-                        "stats": {
-                            "totalPositiveCases": 28,
-                            "activePositiveCases": 26,
-                            "deathCases": 2
-                        },
-                        "districts": [
-                            {
-                                "code": "bokaro",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "code": "hazaribagh",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "ranchi",
-                                "stats": {
-                                    "activePositiveCases": 7
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-KA",
-                        "stats": {
-                            "totalPositiveCases": 279,
-                            "activePositiveCases": 187,
-                            "curedCases": 80,
-                            "deathCases": 12
-                        }
-                    },
-                    {
-                        "stats": {
-                            "activePositiveCases": 167,
-                            "curedCases": 218,
-                            "deathCases": 3,
-                            "totalPositiveCases": 388
-                        },
-                        "districts": [
-                            {
-                                "code": "kasargod",
-                                "stats": {
-                                    "totalPositiveCases": 167,
-                                    "activePositiveCases": 84,
-                                    "curedCases": 83
-                                }
-                            },
-                            {
-                                "code": "kannur",
-                                "stats": {
-                                    "totalPositiveCases": 78,
-                                    "activePositiveCases": 41,
-                                    "curedCases": 37
-                                }
-                            },
-                            {
-                                "code": "ernakulam",
-                                "stats": {
-                                    "curedCases": 17,
-                                    "deathCases": 1,
-                                    "totalPositiveCases": 24,
-                                    "activePositiveCases": 6
-                                }
-                            },
-                            {
-                                "code": "malappuram",
-                                "stats": {
-                                    "curedCases": 11,
-                                    "totalPositiveCases": 20,
-                                    "activePositiveCases": 9
-                                }
-                            },
-                            {
-                                "code": "pathanamthitta",
-                                "stats": {
-                                    "totalPositiveCases": 17,
-                                    "activePositiveCases": 6,
-                                    "curedCases": 11
-                                }
-                            },
-                            {
-                                "code": "kozhikkode",
-                                "stats": {
-                                    "totalPositiveCases": 16,
-                                    "activePositiveCases": 7,
-                                    "curedCases": 9
-                                }
-                            },
-                            {
-                                "code": "thiruvananthapuram",
-                                "stats": {
-                                    "totalPositiveCases": 14,
-                                    "activePositiveCases": 2,
-                                    "curedCases": 11,
-                                    "deathCases": 1
-                                }
-                            },
-                            {
-                                "code": "thrissur",
-                                "stats": {
-                                    "totalPositiveCases": 13,
-                                    "activePositiveCases": 1,
-                                    "curedCases": 12
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "totalPositiveCases": 10,
-                                    "curedCases": 10
-                                },
-                                "code": "idukki"
-                            },
-                            {
-                                "code": "kollam",
-                                "stats": {
-                                    "totalPositiveCases": 9,
-                                    "activePositiveCases": 5,
-                                    "curedCases": 4
-                                }
-                            },
-                            {
-                                "code": "palakkad",
-                                "stats": {
-                                    "totalPositiveCases": 8,
-                                    "activePositiveCases": 2,
-                                    "curedCases": 6
-                                }
-                            },
-                            {
-                                "code": "alappuzha",
-                                "stats": {
-                                    "totalPositiveCases": 5,
-                                    "activePositiveCases": 3,
-                                    "curedCases": 2
-                                }
-                            },
-                            {
-                                "code": "wayanad",
-                                "stats": {
-                                    "curedCases": 2,
-                                    "totalPositiveCases": 3,
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "kottayam",
-                                "stats": {
-                                    "totalPositiveCases": 3,
-                                    "curedCases": 3
-                                }
-                            }
-                        ],
-                        "code": "IN-KL"
-                    },
-                    {
-                        "code": "IN-LA",
-                        "stats": {
-                            "totalPositiveCases": 17,
-                            "activePositiveCases": 7,
-                            "curedCases": 10
-                        },
-                        "districts": [
-                            {
-                                "code": "kargil",
-                                "stats": {
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "code": "leh  (ladakh)",
-                                "stats": {
-                                    "activePositiveCases": 12
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-MP",
-                        "stats": {
-                            "totalPositiveCases": 987,
-                            "activePositiveCases": 870,
-                            "curedCases": 64,
-                            "deathCases": 53
-                        },
-                        "districts": [
-                            {
-                                "code": "barwani",
-                                "stats": {
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "code": "betul",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 83
-                                },
-                                "code": "bhopal"
-                            },
-                            {
-                                "code": "chindwara",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "gwalior",
-                                "stats": {
-                                    "activePositiveCases": 6
-                                }
-                            },
-                            {
-                                "code": "indore",
-                                "stats": {
-                                    "activePositiveCases": 123
-                                }
-                            },
-                            {
-                                "code": "jabalpur",
-                                "stats": {
-                                    "activePositiveCases": 8
-                                }
-                            },
-                            {
-                                "code": "khargon",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "code": "morena",
-                                "stats": {
-                                    "activePositiveCases": 13
-                                }
-                            },
-                            {
-                                "code": "shivpuri",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "ujjain",
-                                "stats": {
-                                    "activePositiveCases": 13
-                                }
-                            },
-                            {
-                                "code": "vidisha",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-MH",
-                        "stats": {
-                            "totalPositiveCases": 2916,
-                            "activePositiveCases": 2434,
-                            "curedCases": 295,
-                            "deathCases": 187
-                        },
-                        "districts": [
-                            {
-                                "stats": {
-                                    "totalPositiveCases": 1896,
-                                    "activePositiveCases": 1579,
-                                    "curedCases": 203,
-                                    "deathCases": 114
-                                },
-                                "code": "mumbai"
-                            },
-                            {
-                                "code": "pune",
-                                "stats": {
-                                    "curedCases": 41,
-                                    "deathCases": 41,
-                                    "totalPositiveCases": 407,
-                                    "activePositiveCases": 325
-                                }
-                            },
-                            {
-                                "code": "thane",
-                                "stats": {
-                                    "totalPositiveCases": 280,
-                                    "activePositiveCases": 269,
-                                    "curedCases": 1,
-                                    "deathCases": 10
-                                }
-                            },
-                            {
-                                "code": "nashik",
-                                "stats": {
-                                    "curedCases": 1,
-                                    "deathCases": 2,
-                                    "totalPositiveCases": 52,
-                                    "activePositiveCases": 49
-                                }
-                            },
-                            {
-                                "code": "palghar",
-                                "stats": {
-                                    "activePositiveCases": 33,
-                                    "deathCases": 4,
-                                    "totalPositiveCases": 37
-                                }
-                            },
-                            {
-                                "code": "ahmadnagar",
-                                "stats": {
-                                    "totalPositiveCases": 27,
-                                    "activePositiveCases": 23,
-                                    "curedCases": 3,
-                                    "deathCases": 1
-                                }
-                            },
-                            {
-                                "code": "buldhana",
-                                "stats": {
-                                    "activePositiveCases": 20,
-                                    "deathCases": 1,
-                                    "totalPositiveCases": 21
-                                }
-                            },
-                            {
-                                "code": "aurangabad",
-                                "stats": {
-                                    "totalPositiveCases": 23,
-                                    "activePositiveCases": 19,
-                                    "curedCases": 2,
-                                    "deathCases": 2
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "totalPositiveCases": 15,
-                                    "activePositiveCases": 14,
-                                    "deathCases": 1
-                                },
-                                "code": "raigad"
-                            },
-                            {
-                                "code": "akola",
-                                "stats": {
-                                    "totalPositiveCases": 13,
-                                    "activePositiveCases": 12,
-                                    "deathCases": 1
-                                }
-                            },
-                            {
-                                "code": "latur",
-                                "stats": {
-                                    "activePositiveCases": 8,
-                                    "totalPositiveCases": 8
-                                }
-                            },
-                            {
-                                "code": "kolhapur",
-                                "stats": {
-                                    "totalPositiveCases": 6,
-                                    "activePositiveCases": 6
-                                }
-                            },
-                            {
-                                "code": "amravati",
-                                "stats": {
-                                    "totalPositiveCases": 6,
-                                    "activePositiveCases": 5,
-                                    "deathCases": 1
-                                }
-                            },
-                            {
-                                "code": "osmanabad",
-                                "stats": {
-                                    "totalPositiveCases": 4,
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "code": "ratnagiri",
-                                "stats": {
-                                    "totalPositiveCases": 6,
-                                    "activePositiveCases": 4,
-                                    "curedCases": 1,
-                                    "deathCases": 1
-                                }
-                            },
-                            {
-                                "code": "satara",
-                                "stats": {
-                                    "curedCases": 1,
-                                    "deathCases": 2,
-                                    "totalPositiveCases": 6,
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "code": "yavatmal",
-                                "stats": {
-                                    "totalPositiveCases": 5,
-                                    "activePositiveCases": 2,
-                                    "curedCases": 3
-                                }
-                            },
-                            {
-                                "code": "beed",
-                                "stats": {
-                                    "totalPositiveCases": 1,
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "washim",
-                                "stats": {
-                                    "totalPositiveCases": 1,
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "jalna",
-                                "stats": {
-                                    "totalPositiveCases": 1,
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 1,
-                                    "totalPositiveCases": 1
-                                },
-                                "code": "hingoli"
-                            },
-                            {
-                                "code": "sangli",
-                                "stats": {
-                                    "totalPositiveCases": 26,
-                                    "activePositiveCases": 1,
-                                    "curedCases": 25
-                                }
-                            },
-                            {
-                                "code": "solapur",
-                                "stats": {
-                                    "deathCases": 1,
-                                    "totalPositiveCases": 2,
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "dhule",
-                                "stats": {
-                                    "totalPositiveCases": 2,
-                                    "activePositiveCases": 1,
-                                    "deathCases": 1
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "totalPositiveCases": 2,
-                                    "activePositiveCases": 1,
-                                    "deathCases": 1
-                                },
-                                "code": "jalgaon"
-                            },
-                            {
-                                "code": "sindhudurg",
-                                "stats": {
-                                    "totalPositiveCases": 1,
-                                    "curedCases": 1
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-MN",
-                        "stats": {
-                            "totalPositiveCases": 2,
-                            "activePositiveCases": 1,
-                            "curedCases": 1
-                        },
-                        "districts": [
-                            {
-                                "code": "thoubal",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "unknown",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "districts": [
-                            {
-                                "code": "aizwal west",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            }
-                        ],
-                        "code": "IN-MZ",
-                        "stats": {
-                            "totalPositiveCases": 1,
-                            "activePositiveCases": 1
-                        }
-                    },
-                    {
-                        "code": "IN-OR",
-                        "stats": {
-                            "totalPositiveCases": 60,
-                            "activePositiveCases": 41,
-                            "curedCases": 18,
-                            "deathCases": 1
-                        },
-                        "districts": [
-                            {
-                                "code": "bhadrak",
-                                "stats": {
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "code": "cuttack",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "dhenkanal",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "jajpur",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "kalahandi",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "kendrapara",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "khurda (bhuvaneshwar)",
-                                "stats": {
-                                    "activePositiveCases": 34
-                                }
-                            },
-                            {
-                                "code": "puri",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "districts": [
-                            {
-                                "code": "mahe",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "pondicherry",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            }
-                        ],
-                        "code": "IN-PY",
-                        "stats": {
-                            "totalPositiveCases": 7,
-                            "activePositiveCases": 6,
-                            "curedCases": 1
-                        }
-                    },
-                    {
-                        "stats": {
-                            "curedCases": 27,
-                            "deathCases": 13,
-                            "totalPositiveCases": 186,
-                            "activePositiveCases": 146
-                        },
-                        "districts": [
-                            {
-                                "code": "amritsar",
-                                "stats": {
-                                    "activePositiveCases": 11
-                                }
-                            },
-                            {
-                                "code": "barnala",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "faridkot",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "fatehgarh sahib (sarhind)",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "hoshiarpur",
-                                "stats": {
-                                    "activePositiveCases": 7
-                                }
-                            },
-                            {
-                                "code": "jalandhar",
-                                "stats": {
-                                    "activePositiveCases": 11
-                                }
-                            },
-                            {
-                                "code": "kapurthala",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "ludhiana",
-                                "stats": {
-                                    "activePositiveCases": 10
-                                }
-                            },
-                            {
-                                "code": "mansa",
-                                "stats": {
-                                    "activePositiveCases": 11
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 4
-                                },
-                                "code": "moga"
-                            },
-                            {
-                                "code": "muktsar",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "nawanshahr (sbs nagar)",
-                                "stats": {
-                                    "activePositiveCases": 19
-                                }
-                            },
-                            {
-                                "code": "pathankot",
-                                "stats": {
-                                    "activePositiveCases": 7
-                                }
-                            },
-                            {
-                                "code": "patiala",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "rupnagar",
-                                "stats": {
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "code": "sangrur",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "sasnagar",
-                                "stats": {
-                                    "activePositiveCases": 38
-                                }
-                            }
-                        ],
-                        "code": "IN-PB"
-                    },
-                    {
-                        "code": "IN-RJ",
-                        "stats": {
-                            "totalPositiveCases": 1023,
-                            "activePositiveCases": 873,
-                            "curedCases": 147,
-                            "deathCases": 3
-                        },
-                        "districts": [
-                            {
-                                "code": "ajmer",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "code": "alwar",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "code": "banswara",
-                                "stats": {
-                                    "activePositiveCases": 12
-                                }
-                            },
-                            {
-                                "code": "barmer",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "bharatpur",
-                                "stats": {
-                                    "activePositiveCases": 8
-                                }
-                            },
-                            {
-                                "code": "bhilwara",
-                                "stats": {
-                                    "activePositiveCases": 28
-                                }
-                            },
-                            {
-                                "code": "bikaner",
-                                "stats": {
-                                    "activePositiveCases": 20
-                                }
-                            },
-                            {
-                                "code": "churu",
-                                "stats": {
-                                    "activePositiveCases": 11
-                                }
-                            },
-                            {
-                                "code": "dausa",
-                                "stats": {
-                                    "activePositiveCases": 6
-                                }
-                            },
-                            {
-                                "code": "dholpur",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "dungarpur",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "code": "jaipur",
-                                "stats": {
-                                    "activePositiveCases": 170
-                                }
-                            },
-                            {
-                                "code": "jaisalmer",
-                                "stats": {
-                                    "activePositiveCases": 19
-                                }
-                            },
-                            {
-                                "code": "jhalawar",
-                                "stats": {
-                                    "activePositiveCases": 9
-                                }
-                            },
-                            {
-                                "code": "jhunjhunu",
-                                "stats": {
-                                    "activePositiveCases": 31
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 34
-                                },
-                                "code": "jodhpur"
-                            },
-                            {
-                                "code": "karauli",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "kota",
-                                "stats": {
-                                    "activePositiveCases": 17
-                                }
-                            },
-                            {
-                                "code": "nagaur",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "pali",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "pratapgarh",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "sikar",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "tonk",
-                                "stats": {
-                                    "activePositiveCases": 27
-                                }
-                            },
-                            {
-                                "code": "udaipur",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "code": "iran evacuees",
-                                "stats": {
-                                    "activePositiveCases": 42
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-TN",
-                        "stats": {
-                            "totalPositiveCases": 1242,
-                            "activePositiveCases": 1110,
-                            "curedCases": 118,
-                            "deathCases": 14
-                        },
-                        "districts": [
-                            {
-                                "code": "ariyalur",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "chengalpattu",
-                                "stats": {
-                                    "activePositiveCases": 23
-                                }
-                            },
-                            {
-                                "code": "chennai",
-                                "stats": {
-                                    "activePositiveCases": 149
-                                }
-                            },
-                            {
-                                "code": "coimbatore",
-                                "stats": {
-                                    "activePositiveCases": 60
-                                }
-                            },
-                            {
-                                "code": "cuddalore",
-                                "stats": {
-                                    "activePositiveCases": 13
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 45
-                                },
-                                "code": "dindigul"
-                            },
-                            {
-                                "code": "erode",
-                                "stats": {
-                                    "activePositiveCases": 32
-                                }
-                            },
-                            {
-                                "code": "kalllakurichi",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "kancheepuram",
-                                "stats": {
-                                    "activePositiveCases": 7
-                                }
-                            },
-                            {
-                                "code": "karur",
-                                "stats": {
-                                    "activePositiveCases": 22
-                                }
-                            },
-                            {
-                                "code": "madurai",
-                                "stats": {
-                                    "activePositiveCases": 24
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 11
-                                },
-                                "code": "nagapattinam"
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 6
-                                },
-                                "code": "nagerkoil (kanyakumari)"
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 28
-                                },
-                                "code": "namakkal"
-                            },
-                            {
-                                "code": "perambalur",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 2
-                                },
-                                "code": "ramanathapuram"
-                            },
-                            {
-                                "code": "ranipet",
-                                "stats": {
-                                    "activePositiveCases": 28
-                                }
-                            },
-                            {
-                                "code": "salem",
-                                "stats": {
-                                    "activePositiveCases": 11
-                                }
-                            },
-                            {
-                                "code": "sivagangai",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "code": "thanjavur",
-                                "stats": {
-                                    "activePositiveCases": 11
-                                }
-                            },
-                            {
-                                "code": "theni",
-                                "stats": {
-                                    "activePositiveCases": 24
-                                }
-                            },
-                            {
-                                "code": "thiruvallur",
-                                "stats": {
-                                    "activePositiveCases": 12
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 12
-                                },
-                                "code": "thiruvarur"
-                            },
-                            {
-                                "code": "thoothukudi",
-                                "stats": {
-                                    "activePositiveCases": 17
-                                }
-                            },
-                            {
-                                "code": "tiruchirapalli",
-                                "stats": {
-                                    "activePositiveCases": 30
-                                }
-                            },
-                            {
-                                "code": "tirunelveli",
-                                "stats": {
-                                    "activePositiveCases": 38
-                                }
-                            },
-                            {
-                                "code": "tirupattur",
-                                "stats": {
-                                    "activePositiveCases": 11
-                                }
-                            },
-                            {
-                                "code": "tiruppur",
-                                "stats": {
-                                    "activePositiveCases": 20
-                                }
-                            },
-                            {
-                                "code": "tiruvannamalai",
-                                "stats": {
-                                    "activePositiveCases": 9
-                                }
-                            },
-                            {
-                                "code": "udagamandalam",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "code": "vellore",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "code": "villupuram",
-                                "stats": {
-                                    "activePositiveCases": 16
-                                }
-                            },
-                            {
-                                "code": "virudhunagar",
-                                "stats": {
-                                    "activePositiveCases": 11
-                                }
-                            },
-                            {
-                                "code": "unknown",
-                                "stats": {
-                                    "activePositiveCases": 144
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "stats": {
-                            "totalPositiveCases": 647,
-                            "activePositiveCases": 509,
-                            "curedCases": 120,
-                            "deathCases": 18
-                        },
-                        "districts": [
-                            {
-                                "stats": {
-                                    "activePositiveCases": 11
-                                },
-                                "code": "adilabad"
-                            },
-                            {
-                                "code": "bhupalpally (jayashanker)",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "gadwal (jogulamba)",
-                                "stats": {
-                                    "activePositiveCases": 22
-                                }
-                            },
-                            {
-                                "code": "hyderabad",
-                                "stats": {
-                                    "activePositiveCases": 213
-                                }
-                            },
-                            {
-                                "code": "hyderabad rural (ranga reddy)",
-                                "stats": {
-                                    "activePositiveCases": 23
-                                }
-                            },
-                            {
-                                "code": "jagityal",
-                                "stats": {
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 2
-                                },
-                                "code": "janagoan"
-                            },
-                            {
-                                "code": "kamareddy",
-                                "stats": {
-                                    "activePositiveCases": 10
-                                }
-                            },
-                            {
-                                "code": "karimnagar",
-                                "stats": {
-                                    "activePositiveCases": 18
-                                }
-                            },
-                            {
-                                "code": "khammam",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "kothagudem (badadri)",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "code": "mahaboobnagar",
-                                "stats": {
-                                    "activePositiveCases": 11
-                                }
-                            },
-                            {
-                                "code": "mahabubabad",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "medak",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 18
-                                },
-                                "code": "medchal"
-                            },
-                            {
-                                "code": "mulugu",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "nagarkurnool",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "nalgonda",
-                                "stats": {
-                                    "activePositiveCases": 14
-                                }
-                            },
-                            {
-                                "code": "nirmal",
-                                "stats": {
-                                    "activePositiveCases": 15
-                                }
-                            },
-                            {
-                                "code": "nizamabad",
-                                "stats": {
-                                    "activePositiveCases": 45
-                                }
-                            },
-                            {
-                                "code": "peddapally",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "sangareddy",
-                                "stats": {
-                                    "activePositiveCases": 8
-                                }
-                            },
-                            {
-                                "code": "siddipet",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "suryapet",
-                                "stats": {
-                                    "activePositiveCases": 10
-                                }
-                            },
-                            {
-                                "code": "vikarabad",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "code": "warangal",
-                                "stats": {
-                                    "activePositiveCases": 22
-                                }
-                            },
-                            {
-                                "code": "warangal(rural)",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            }
-                        ],
-                        "code": "IN-TG"
-                    },
-                    {
-                        "code": "IN-TR",
-                        "stats": {
-                            "totalPositiveCases": 2,
-                            "activePositiveCases": 1,
-                            "curedCases": 1
-                        },
-                        "districts": [
-                            {
-                                "code": "gomati",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "districts": [
-                            {
-                                "code": "agra",
-                                "stats": {
-                                    "activePositiveCases": 83
-                                }
-                            },
-                            {
-                                "code": "allahabad",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "auraiya",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "azamgarh",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "code": "baghpat",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "code": "banda",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "bara-banki",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "bareilly",
-                                "stats": {
-                                    "activePositiveCases": 6
-                                }
-                            },
-                            {
-                                "code": "basti",
-                                "stats": {
-                                    "activePositiveCases": 8
-                                }
-                            },
-                            {
-                                "code": "bijnor",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "budaun",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "bulandshahar",
-                                "stats": {
-                                    "activePositiveCases": 8
-                                }
-                            },
-                            {
-                                "code": "firozabad",
-                                "stats": {
-                                    "activePositiveCases": 10
-                                }
-                            },
-                            {
-                                "code": "gautam budha nagar",
-                                "stats": {
-                                    "activePositiveCases": 65
-                                }
-                            },
-                            {
-                                "code": "ghaziabad",
-                                "stats": {
-                                    "activePositiveCases": 25
-                                }
-                            },
-                            {
-                                "code": "ghazipur",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "code": "hardoi",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "hapur",
-                                "stats": {
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "code": "hathras",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "code": "jaunpur",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "code": "amroha",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "kanpur",
-                                "stats": {
-                                    "activePositiveCases": 9
-                                }
-                            },
-                            {
-                                "code": "kaushambi",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "lakhimpur kheri",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "code": "lucknow",
-                                "stats": {
-                                    "activePositiveCases": 29
-                                }
-                            },
-                            {
-                                "code": "maharajganj",
-                                "stats": {
-                                    "activePositiveCases": 6
-                                }
-                            },
-                            {
-                                "code": "mathura",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "meerut",
-                                "stats": {
-                                    "activePositiveCases": 38
-                                }
-                            },
-                            {
-                                "code": "mirzapur",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "moradabad",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "muzaffar nagar",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "code": "pilibhit",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "pratapgarh",
-                                "stats": {
-                                    "activePositiveCases": 6
-                                }
-                            },
-                            {
-                                "code": "rae-bareilly",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "rampur",
-                                "stats": {
-                                    "activePositiveCases": 5
-                                }
-                            },
-                            {
-                                "code": "saharanpur",
-                                "stats": {
-                                    "activePositiveCases": 20
-                                }
-                            },
-                            {
-                                "code": "shahjahanpur",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "shamli",
-                                "stats": {
-                                    "activePositiveCases": 17
-                                }
-                            },
-                            {
-                                "code": "sitapur",
-                                "stats": {
-                                    "activePositiveCases": 10
-                                }
-                            },
-                            {
-                                "code": "varanasi",
-                                "stats": {
-                                    "activePositiveCases": 9
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 21
-                                },
-                                "code": "unknown"
-                            }
-                        ],
-                        "code": "IN-UP",
-                        "stats": {
-                            "activePositiveCases": 673,
-                            "curedCases": 51,
-                            "deathCases": 11,
-                            "totalPositiveCases": 735
-                        }
-                    },
-                    {
-                        "code": "IN-UT",
-                        "stats": {
-                            "activePositiveCases": 28,
-                            "curedCases": 9,
-                            "totalPositiveCases": 37
-                        },
-                        "districts": [
-                            {
-                                "code": "almora",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "dehradun",
-                                "stats": {
-                                    "activePositiveCases": 18
-                                }
-                            },
-                            {
-                                "code": "haridwar",
-                                "stats": {
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "code": "nainital",
-                                "stats": {
-                                    "activePositiveCases": 8
-                                }
-                            },
-                            {
-                                "code": "pauri garhwal",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "udhamsingh nagar",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-WB",
-                        "stats": {
-                            "activePositiveCases": 182,
-                            "curedCases": 42,
-                            "deathCases": 7,
-                            "totalPositiveCases": 231
-                        },
-                        "districts": [
-                            {
-                                "code": "hooghly",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "code": "howrah",
-                                "stats": {
-                                    "activePositiveCases": 7
-                                }
-                            },
-                            {
-                                "code": "jalpaiguri",
-                                "stats": {
-                                    "activePositiveCases": 4
-                                }
-                            },
-                            {
-                                "code": "kalimpomg",
-                                "stats": {
-                                    "activePositiveCases": 7
-                                }
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 29
-                                },
-                                "code": "kolkata"
-                            },
-                            {
-                                "stats": {
-                                    "activePositiveCases": 5
-                                },
-                                "code": "nadia"
-                            },
-                            {
-                                "code": "north 24 parganas",
-                                "stats": {
-                                    "activePositiveCases": 3
-                                }
-                            },
-                            {
-                                "code": "paschim mednipur",
-                                "stats": {
-                                    "activePositiveCases": 2
-                                }
-                            },
-                            {
-                                "code": "purba mednipur",
-                                "stats": {
-                                    "activePositiveCases": 7
-                                }
-                            },
-                            {
-                                "code": "south 24 parganas",
-                                "stats": {
-                                    "activePositiveCases": 1
-                                }
-                            },
-                            {
-                                "code": "unknown",
-                                "stats": {
-                                    "activePositiveCases": 47
-                                }
-                            }
-                        ]
-                    },
-                    {
-                        "code": "IN-NL",
-                        "stats": {}
-                    },
-                    {
-                        "code": "IN-ML",
-                        "stats": {
-                            "totalPositiveCases": 7,
-                            "activePositiveCases": 6,
-                            "deathCases": 1
-                        }
-                    }
-                ]
+               "code":"IN-AN",
+               "stats":{
+                  "totalPositiveCases":17,
+                  "activePositiveCases":6,
+                  "curedCases":11,
+                  "deathCases":0,
+                  "totalTestsConducted":0
+               },
+               "districts":[
+                  {
+                     "code":"south_andaman",
+                     "stats":{
+                        "totalPositiveCases":16
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-AP",
+               "stats":{
+                  "totalPositiveCases":813,
+                  "activePositiveCases":669,
+                  "curedCases":120,
+                  "deathCases":24,
+                  "totalTestsConducted":35755
+               },
+               "districts":[
+                  {
+                     "code":"ananthapur",
+                     "stats":{
+                        "totalPositiveCases":36,
+                        "activePositiveCases":26,
+                        "curedCases":7,
+                        "deathCases":3
+                     }
+                  },
+                  {
+                     "code":"chittoor",
+                     "stats":{
+                        "totalPositiveCases":59,
+                        "activePositiveCases":55,
+                        "curedCases":4,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"east_godavari",
+                     "stats":{
+                        "totalPositiveCases":26,
+                        "activePositiveCases":18,
+                        "curedCases":8,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"guntur",
+                     "stats":{
+                        "totalPositiveCases":177,
+                        "activePositiveCases":146,
+                        "curedCases":23,
+                        "deathCases":8
+                     }
+                  },
+                  {
+                     "code":"kadapa",
+                     "stats":{
+                        "totalPositiveCases":51,
+                        "activePositiveCases":28,
+                        "curedCases":23,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"krishna",
+                     "stats":{
+                        "totalPositiveCases":86,
+                        "activePositiveCases":64,
+                        "curedCases":16,
+                        "deathCases":6
+                     }
+                  },
+                  {
+                     "code":"kurnool",
+                     "stats":{
+                        "totalPositiveCases":203,
+                        "activePositiveCases":194,
+                        "curedCases":4,
+                        "deathCases":5
+                     }
+                  },
+                  {
+                     "code":"nellore",
+                     "stats":{
+                        "totalPositiveCases":67,
+                        "activePositiveCases":59,
+                        "curedCases":6,
+                        "deathCases":2
+                     }
+                  },
+                  {
+                     "code":"prakasam",
+                     "stats":{
+                        "totalPositiveCases":48,
+                        "activePositiveCases":47,
+                        "curedCases":1,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"srikakulam",
+                     "stats":{
+                        "totalPositiveCases":0,
+                        "activePositiveCases":0,
+                        "curedCases":0,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"visakhapatnam",
+                     "stats":{
+                        "totalPositiveCases":21,
+                        "activePositiveCases":2,
+                        "curedCases":19,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"vizianagaram",
+                     "stats":{
+                        "totalPositiveCases":0,
+                        "activePositiveCases":0,
+                        "curedCases":0,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"west_godavari",
+                     "stats":{
+                        "totalPositiveCases":39,
+                        "activePositiveCases":30,
+                        "curedCases":9,
+                        "deathCases":0
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-AR",
+               "stats":{
+                  "totalPositiveCases":1,
+                  "activePositiveCases":0,
+                  "curedCases":1,
+                  "deathCases":0,
+                  "totalTestsConducted":436
+               },
+               "districts":[
+                  {
+                     "code":"lohit",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-AS",
+               "stats":{
+                  "totalPositiveCases":35,
+                  "activePositiveCases":15,
+                  "curedCases":19,
+                  "deathCases":1,
+                  "totalTestsConducted":5112
+               },
+               "districts":[
+                  {
+                     "code":"cachar",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"dhubri",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"goalpara",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"golaghat",
+                     "stats":{
+                        "totalPositiveCases":9
+                     }
+                  },
+                  {
+                     "code":"hailakandi",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"kamrup",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"kamrup_metro",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"karimganj",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"lakhimpur",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"marigaon",
+                     "stats":{
+                        "totalPositiveCases":6
+                     }
+                  },
+                  {
+                     "code":"nalbari",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"s_mancachar",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-BR",
+               "stats":{
+                  "totalPositiveCases":126,
+                  "activePositiveCases":78,
+                  "curedCases":46,
+                  "deathCases":2,
+                  "totalTestsConducted":12077
+               },
+               "districts":[
+                  {
+                     "code":"begusarai",
+                     "stats":{
+                        "totalPositiveCases":9
+                     }
+                  },
+                  {
+                     "code":"bhagalpur",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"bhojpur",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"buxar",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"gaya",
+                     "stats":{
+                        "totalPositiveCases":5
+                     }
+                  },
+                  {
+                     "code":"gopalganj",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"lakhisarai",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"munger",
+                     "stats":{
+                        "totalPositiveCases":20
+                     }
+                  },
+                  {
+                     "code":"nalanda",
+                     "stats":{
+                        "totalPositiveCases":28
+                     }
+                  },
+                  {
+                     "code":"nawada",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"patna",
+                     "stats":{
+                        "totalPositiveCases":7
+                     }
+                  },
+                  {
+                     "code":"saran",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"siwan",
+                     "stats":{
+                        "totalPositiveCases":29
+                     }
+                  },
+                  {
+                     "code":"vaishali",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-CH",
+               "stats":{
+                  "totalPositiveCases":27,
+                  "activePositiveCases":13,
+                  "curedCases":14,
+                  "deathCases":0,
+                  "totalTestsConducted":497
+               },
+               "districts":[
+                  {
+                     "code":"chandigarh",
+                     "stats":{
+                        "totalPositiveCases":26
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-CT",
+               "stats":{
+                  "totalPositiveCases":36,
+                  "activePositiveCases":10,
+                  "curedCases":26,
+                  "deathCases":0,
+                  "totalTestsConducted":7601
+               },
+               "districts":[
+                  {
+                     "code":"bilaspur",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"durg",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"korba",
+                     "stats":{
+                        "totalPositiveCases":28
+                     }
+                  },
+                  {
+                     "code":"raipur",
+                     "stats":{
+                        "totalPositiveCases":5
+                     }
+                  },
+                  {
+                     "code":"rajnandgaon",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-DL",
+               "stats":{
+                  "totalPositiveCases":2156,
+                  "activePositiveCases":1498,
+                  "curedCases":611,
+                  "deathCases":47,
+                  "totalTestsConducted":25900
+               },
+               "districts":[
+                  {
+                     "code":"central_delhi",
+                     "stats":{
+                        "totalPositiveCases":184
+                     }
+                  },
+                  {
+                     "code":"east_delhi",
+                     "stats":{
+                        "totalPositiveCases":38
+                     }
+                  },
+                  {
+                     "code":"new_delhi",
+                     "stats":{
+                        "totalPositiveCases":37
+                     }
+                  },
+                  {
+                     "code":"north_delhi",
+                     "stats":{
+                        "totalPositiveCases":60
+                     }
+                  },
+                  {
+                     "code":"north_east_delhi",
+                     "stats":{
+                        "totalPositiveCases":25
+                     }
+                  },
+                  {
+                     "code":"north_west_delhi",
+                     "stats":{
+                        "totalPositiveCases":32
+                     }
+                  },
+                  {
+                     "code":"shahadara",
+                     "stats":{
+                        "totalPositiveCases":48
+                     }
+                  },
+                  {
+                     "code":"south_delhi",
+                     "stats":{
+                        "totalPositiveCases":70
+                     }
+                  },
+                  {
+                     "code":"south_east",
+                     "stats":{
+                        "totalPositiveCases":130
+                     }
+                  },
+                  {
+                     "code":"south_west_delhi",
+                     "stats":{
+                        "totalPositiveCases":42
+                     }
+                  },
+                  {
+                     "code":"west_delhi",
+                     "stats":{
+                        "totalPositiveCases":122
+                     }
+                  },
+                  {
+                     "code":"tj_from_quaritine",
+                     "stats":{
+                        "totalPositiveCases":1080
+                     }
+                  },
+                  {
+                     "code":"others_non_tracable",
+                     "stats":{
+                        "totalPositiveCases":213
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-GA",
+               "stats":{
+                  "totalPositiveCases":7,
+                  "activePositiveCases":0,
+                  "curedCases":7,
+                  "deathCases":0,
+                  "totalTestsConducted":901
+               },
+               "districts":[
+                  {
+                     "code":"north_goa",
+                     "stats":{
+                        "totalPositiveCases":6
+                     }
+                  },
+                  {
+                     "code":"south_goa",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-GJ",
+               "stats":{
+                  "totalPositiveCases":2272,
+                  "activePositiveCases":2033,
+                  "curedCases":144,
+                  "deathCases":95,
+                  "totalTestsConducted":35543
+               },
+               "districts":[
+                  {
+                     "code":"ahmedabad",
+                     "stats":{
+                        "totalPositiveCases":1501,
+                        "activePositiveCases":1353,
+                        "curedCases":86,
+                        "deathCases":62,
+                        "totalTestsConducted":12611,
+                        "totalPeopleQuarantined":7594
+                     }
+                  },
+                  {
+                     "code":"anand",
+                     "stats":{
+                        "totalPositiveCases":30,
+                        "activePositiveCases":24,
+                        "curedCases":4,
+                        "deathCases":2,
+                        "totalTestsConducted":310,
+                        "totalPeopleQuarantined":1556
+                     }
+                  },
+                  {
+                     "code":"aravalli",
+                     "stats":{
+                        "totalPositiveCases":17,
+                        "activePositiveCases":16,
+                        "curedCases":0,
+                        "deathCases":1,
+                        "totalTestsConducted":244,
+                        "totalPeopleQuarantined":949
+                     }
+                  },
+                  {
+                     "code":"banaskantha",
+                     "stats":{
+                        "totalPositiveCases":16,
+                        "activePositiveCases":15,
+                        "curedCases":1,
+                        "deathCases":0,
+                        "totalTestsConducted":252,
+                        "totalPeopleQuarantined":4911
+                     }
+                  },
+                  {
+                     "code":"bharuch",
+                     "stats":{
+                        "totalPositiveCases":24,
+                        "activePositiveCases":19,
+                        "curedCases":3,
+                        "deathCases":2,
+                        "totalTestsConducted":514,
+                        "totalPeopleQuarantined":432
+                     }
+                  },
+                  {
+                     "code":"bhavnagar",
+                     "stats":{
+                        "totalPositiveCases":32,
+                        "activePositiveCases":9,
+                        "curedCases":18,
+                        "deathCases":5,
+                        "totalTestsConducted":1471,
+                        "totalPeopleQuarantined":298
+                     }
+                  },
+                  {
+                     "code":"botad",
+                     "stats":{
+                        "totalPositiveCases":9,
+                        "activePositiveCases":8,
+                        "curedCases":0,
+                        "deathCases":1,
+                        "totalTestsConducted":194,
+                        "totalPeopleQuarantined":237
+                     }
+                  },
+                  {
+                     "code":"chhota_udaipur",
+                     "stats":{
+                        "totalPositiveCases":11,
+                        "activePositiveCases":9,
+                        "curedCases":2,
+                        "deathCases":0,
+                        "totalTestsConducted":93,
+                        "totalPeopleQuarantined":15
+                     }
+                  },
+                  {
+                     "code":"dahod",
+                     "stats":{
+                        "totalPositiveCases":4,
+                        "activePositiveCases":4,
+                        "curedCases":0,
+                        "deathCases":0,
+                        "totalTestsConducted":178,
+                        "totalPeopleQuarantined":357
+                     }
+                  },
+                  {
+                     "code":"gandhinagar",
+                     "stats":{
+                        "totalPositiveCases":17,
+                        "activePositiveCases":4,
+                        "curedCases":11,
+                        "deathCases":2,
+                        "totalTestsConducted":403,
+                        "totalPeopleQuarantined":254
+                     }
+                  },
+                  {
+                     "code":"gir_somnath",
+                     "stats":{
+                        "totalPositiveCases":3,
+                        "activePositiveCases":1,
+                        "curedCases":2,
+                        "deathCases":0,
+                        "totalTestsConducted":72,
+                        "totalPeopleQuarantined":32
+                     }
+                  },
+                  {
+                     "code":"jamnagar",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":0,
+                        "curedCases":0,
+                        "deathCases":1,
+                        "totalTestsConducted":599,
+                        "totalPeopleQuarantined":892
+                     }
+                  },
+                  {
+                     "code":"kutch",
+                     "stats":{
+                        "totalPositiveCases":6,
+                        "activePositiveCases":4,
+                        "curedCases":1,
+                        "deathCases":1,
+                        "totalTestsConducted":353,
+                        "totalPeopleQuarantined":1420
+                     }
+                  },
+                  {
+                     "code":"kheda",
+                     "stats":{
+                        "totalPositiveCases":3,
+                        "activePositiveCases":3,
+                        "curedCases":0,
+                        "deathCases":0,
+                        "totalTestsConducted":249,
+                        "totalPeopleQuarantined":122
+                     }
+                  },
+                  {
+                     "code":"mahisagar",
+                     "stats":{
+                        "totalPositiveCases":12,
+                        "activePositiveCases":12,
+                        "curedCases":0,
+                        "deathCases":0,
+                        "totalTestsConducted":120,
+                        "totalPeopleQuarantined":1561
+                     }
+                  },
+                  {
+                     "code":"mehsana",
+                     "stats":{
+                        "totalPositiveCases":7,
+                        "activePositiveCases":5,
+                        "curedCases":2,
+                        "deathCases":0,
+                        "totalTestsConducted":128,
+                        "totalPeopleQuarantined":143
+                     }
+                  },
+                  {
+                     "code":"morbi",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":1,
+                        "curedCases":0,
+                        "deathCases":0,
+                        "totalTestsConducted":93,
+                        "totalPeopleQuarantined":122
+                     }
+                  },
+                  {
+                     "code":"narmada",
+                     "stats":{
+                        "totalPositiveCases":12,
+                        "activePositiveCases":12,
+                        "curedCases":0,
+                        "deathCases":0,
+                        "totalTestsConducted":523,
+                        "totalPeopleQuarantined":826
+                     }
+                  },
+                  {
+                     "code":"navsari",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":1,
+                        "curedCases":0,
+                        "deathCases":0,
+                        "totalTestsConducted":398,
+                        "totalPeopleQuarantined":2
+                     }
+                  },
+                  {
+                     "code":"panchmahal",
+                     "stats":{
+                        "totalPositiveCases":11,
+                        "activePositiveCases":9,
+                        "curedCases":0,
+                        "deathCases":2,
+                        "totalTestsConducted":93,
+                        "totalPeopleQuarantined":494
+                     }
+                  },
+                  {
+                     "code":"patan",
+                     "stats":{
+                        "totalPositiveCases":15,
+                        "activePositiveCases":3,
+                        "curedCases":11,
+                        "deathCases":1,
+                        "totalTestsConducted":212,
+                        "totalPeopleQuarantined":79
+                     }
+                  },
+                  {
+                     "code":"porbandar",
+                     "stats":{
+                        "totalPositiveCases":3,
+                        "activePositiveCases":0,
+                        "curedCases":3,
+                        "deathCases":0,
+                        "totalTestsConducted":211,
+                        "totalPeopleQuarantined":51
+                     }
+                  },
+                  {
+                     "code":"rajkot",
+                     "stats":{
+                        "totalPositiveCases":41,
+                        "activePositiveCases":29,
+                        "curedCases":12,
+                        "deathCases":0,
+                        "totalTestsConducted":1326,
+                        "totalPeopleQuarantined":498
+                     }
+                  },
+                  {
+                     "code":"sabarkantha",
+                     "stats":{
+                        "totalPositiveCases":3,
+                        "activePositiveCases":1,
+                        "curedCases":2,
+                        "deathCases":0,
+                        "totalTestsConducted":229,
+                        "totalPeopleQuarantined":278
+                     }
+                  },
+                  {
+                     "code":"surat",
+                     "stats":{
+                        "totalPositiveCases":415,
+                        "activePositiveCases":390,
+                        "curedCases":13,
+                        "deathCases":12,
+                        "totalTestsConducted":9117,
+                        "totalPeopleQuarantined":3312
+                     }
+                  },
+                  {
+                     "code":"tapi",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":1,
+                        "curedCases":0,
+                        "deathCases":0,
+                        "totalTestsConducted":167,
+                        "totalPeopleQuarantined":53
+                     }
+                  },
+                  {
+                     "code":"vadodara",
+                     "stats":{
+                        "totalPositiveCases":208,
+                        "activePositiveCases":190,
+                        "curedCases":8,
+                        "deathCases":10,
+                        "totalTestsConducted":1810,
+                        "totalPeopleQuarantined":500
+                     }
+                  },
+                  {
+                     "code":"valsad",
+                     "stats":{
+                        "totalPositiveCases":3,
+                        "activePositiveCases":2,
+                        "curedCases":0,
+                        "deathCases":1,
+                        "totalTestsConducted":322,
+                        "totalPeopleQuarantined":7
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-HR",
+               "stats":{
+                  "totalPositiveCases":254,
+                  "activePositiveCases":124,
+                  "curedCases":127,
+                  "deathCases":3,
+                  "totalTestsConducted":14560
+               },
+               "districts":[
+                  {
+                     "code":"ambala",
+                     "stats":{
+                        "totalPositiveCases":12
+                     }
+                  },
+                  {
+                     "code":"bhiwani",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"charkhi_dadri",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"faridabad",
+                     "stats":{
+                        "totalPositiveCases":42
+                     }
+                  },
+                  {
+                     "code":"fatehabad",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"gurgaon",
+                     "stats":{
+                        "totalPositiveCases":38
+                     }
+                  },
+                  {
+                     "code":"hissar",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"jind",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"kaithal",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"karnal",
+                     "stats":{
+                        "totalPositiveCases":6
+                     }
+                  },
+                  {
+                     "code":"kurukshetra",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"nuh",
+                     "stats":{
+                        "totalPositiveCases":57
+                     }
+                  },
+                  {
+                     "code":"palwal",
+                     "stats":{
+                        "totalPositiveCases":34
+                     }
+                  },
+                  {
+                     "code":"panchkula",
+                     "stats":{
+                        "totalPositiveCases":18
+                     }
+                  },
+                  {
+                     "code":"panipat",
+                     "stats":{
+                        "totalPositiveCases":5
+                     }
+                  },
+                  {
+                     "code":"rohtak",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"sirsa",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"sonepat",
+                     "stats":{
+                        "totalPositiveCases":7
+                     }
+                  },
+                  {
+                     "code":"yamunanagar",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"",
+                     "stats":{
+                        "totalPositiveCases":14
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-HP",
+               "stats":{
+                  "totalPositiveCases":39,
+                  "activePositiveCases":22,
+                  "curedCases":16,
+                  "deathCases":1,
+                  "totalTestsConducted":2892
+               },
+               "districts":[
+                  {
+                     "code":"chamba",
+                     "stats":{
+                        "totalPositiveCases":6
+                     }
+                  },
+                  {
+                     "code":"hamirpur",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"kangra",
+                     "stats":{
+                        "totalPositiveCases":5
+                     }
+                  },
+                  {
+                     "code":"sirmaur",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"solan",
+                     "stats":{
+                        "totalPositiveCases":9
+                     }
+                  },
+                  {
+                     "code":"una",
+                     "stats":{
+                        "totalPositiveCases":16
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-JK",
+               "stats":{
+                  "totalPositiveCases":380,
+                  "activePositiveCases":294,
+                  "curedCases":81,
+                  "deathCases":5,
+                  "totalTestsConducted":8612
+               },
+               "districts":[
+                  {
+                     "code":"anantnag",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"badgam",
+                     "stats":{
+                        "totalPositiveCases":13
+                     }
+                  },
+                  {
+                     "code":"bandipora",
+                     "stats":{
+                        "totalPositiveCases":81
+                     }
+                  },
+                  {
+                     "code":"baramulla",
+                     "stats":{
+                        "totalPositiveCases":43
+                     }
+                  },
+                  {
+                     "code":"ganderbal",
+                     "stats":{
+                        "totalPositiveCases":14
+                     }
+                  },
+                  {
+                     "code":"jammu",
+                     "stats":{
+                        "totalPositiveCases":27
+                     }
+                  },
+                  {
+                     "code":"kulgam",
+                     "stats":{
+                        "totalPositiveCases":6
+                     }
+                  },
+                  {
+                     "code":"kupwara",
+                     "stats":{
+                        "totalPositiveCases":31
+                     }
+                  },
+                  {
+                     "code":"pulwama",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"rajouri",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"samba",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"shopian",
+                     "stats":{
+                        "totalPositiveCases":22
+                     }
+                  },
+                  {
+                     "code":"srinagar",
+                     "stats":{
+                        "totalPositiveCases":79
+                     }
+                  },
+                  {
+                     "code":"udhampur",
+                     "stats":{
+                        "totalPositiveCases":20
+                     }
+                  },
+                  {
+                     "code":"",
+                     "stats":{
+                        "totalPositiveCases":18
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-JH",
+               "stats":{
+                  "totalPositiveCases":45,
+                  "activePositiveCases":42,
+                  "curedCases":0,
+                  "deathCases":3,
+                  "totalTestsConducted":5508
+               },
+               "districts":[
+                  {
+                     "code":"bokaro",
+                     "stats":{
+                        "totalPositiveCases":10
+                     }
+                  },
+                  {
+                     "code":"deoghar",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"dhanbad",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"giridh",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"hazaribagh",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"koderma",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"ranchi",
+                     "stats":{
+                        "totalPositiveCases":25
+                     }
+                  },
+                  {
+                     "code":"simdega",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-KA",
+               "stats":{
+                  "totalPositiveCases":425,
+                  "activePositiveCases":279,
+                  "curedCases":129,
+                  "deathCases":17,
+                  "totalTestsConducted":23460
+               },
+               "districts":[
+                  {
+                     "code":"bengaluru",
+                     "stats":{
+                        "totalPositiveCases":96,
+                        "activePositiveCases":39,
+                        "curedCases":52,
+                        "deathCases":5
+                     }
+                  },
+                  {
+                     "code":"mysuru",
+                     "stats":{
+                        "totalPositiveCases":85,
+                        "activePositiveCases":55,
+                        "curedCases":30,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"belagavi",
+                     "stats":{
+                        "totalPositiveCases":43,
+                        "activePositiveCases":39,
+                        "curedCases":3,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"kalaburagi",
+                     "stats":{
+                        "totalPositiveCases":35,
+                        "activePositiveCases":28,
+                        "curedCases":3,
+                        "deathCases":4
+                     }
+                  },
+                  {
+                     "code":"vijayapura",
+                     "stats":{
+                        "totalPositiveCases":35,
+                        "activePositiveCases":33,
+                        "curedCases":0,
+                        "deathCases":2
+                     }
+                  },
+                  {
+                     "code":"chikkaballapura",
+                     "stats":{
+                        "totalPositiveCases":15,
+                        "activePositiveCases":5,
+                        "curedCases":9,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"bagalkote",
+                     "stats":{
+                        "totalPositiveCases":21,
+                        "activePositiveCases":18,
+                        "curedCases":2,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"bidar",
+                     "stats":{
+                        "totalPositiveCases":15,
+                        "activePositiveCases":15,
+                        "curedCases":0,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"ballari",
+                     "stats":{
+                        "totalPositiveCases":13,
+                        "activePositiveCases":13,
+                        "curedCases":0,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"dakshina_kannada",
+                     "stats":{
+                        "totalPositiveCases":14,
+                        "activePositiveCases":3,
+                        "curedCases":10,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"mandya",
+                     "stats":{
+                        "totalPositiveCases":12,
+                        "activePositiveCases":12,
+                        "curedCases":0,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"uttara_kannada",
+                     "stats":{
+                        "totalPositiveCases":11,
+                        "activePositiveCases":2,
+                        "curedCases":9,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"bengaluru_rural",
+                     "stats":{
+                        "totalPositiveCases":7,
+                        "activePositiveCases":6,
+                        "curedCases":1,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"dharwar",
+                     "stats":{
+                        "totalPositiveCases":7,
+                        "activePositiveCases":6,
+                        "curedCases":1,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"davanagere",
+                     "stats":{
+                        "totalPositiveCases":4,
+                        "activePositiveCases":2,
+                        "curedCases":2,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"udupi",
+                     "stats":{
+                        "totalPositiveCases":4,
+                        "activePositiveCases":0,
+                        "curedCases":4,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"gadag",
+                     "stats":{
+                        "totalPositiveCases":4,
+                        "activePositiveCases":3,
+                        "curedCases":0,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"tumakuru",
+                     "stats":{
+                        "totalPositiveCases":2,
+                        "activePositiveCases":0,
+                        "curedCases":1,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"chitradurga",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":0,
+                        "curedCases":1,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"kodagu",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":0,
+                        "curedCases":1,
+                        "deathCases":0
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-KL",
+               "stats":{
+                  "totalPositiveCases":427,
+                  "activePositiveCases":101,
+                  "curedCases":323,
+                  "deathCases":3,
+                  "totalTestsConducted":20252
+               },
+               "districts":[
+                  {
+                     "code":"kasargod",
+                     "stats":{
+                        "totalPositiveCases":172,
+                        "activePositiveCases":26,
+                        "curedCases":146,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"kannur",
+                     "stats":{
+                        "totalPositiveCases":109,
+                        "activePositiveCases":61,
+                        "curedCases":48,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"ernakulam",
+                     "stats":{
+                        "totalPositiveCases":24,
+                        "activePositiveCases":3,
+                        "curedCases":20,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"kozhikkode",
+                     "stats":{
+                        "totalPositiveCases":22,
+                        "activePositiveCases":9,
+                        "curedCases":13,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"malappuram",
+                     "stats":{
+                        "totalPositiveCases":22,
+                        "activePositiveCases":8,
+                        "curedCases":14,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"pathanamthitta",
+                     "stats":{
+                        "totalPositiveCases":17,
+                        "activePositiveCases":6,
+                        "curedCases":11,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"thiruvananthapuram",
+                     "stats":{
+                        "totalPositiveCases":14,
+                        "activePositiveCases":1,
+                        "curedCases":12,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"thrissur",
+                     "stats":{
+                        "totalPositiveCases":13,
+                        "activePositiveCases":0,
+                        "curedCases":13,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"palakkad",
+                     "stats":{
+                        "totalPositiveCases":12,
+                        "activePositiveCases":5,
+                        "curedCases":7,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"kollam",
+                     "stats":{
+                        "totalPositiveCases":10,
+                        "activePositiveCases":6,
+                        "curedCases":4,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"idukki",
+                     "stats":{
+                        "totalPositiveCases":10,
+                        "activePositiveCases":0,
+                        "curedCases":10,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"alappuzha",
+                     "stats":{
+                        "totalPositiveCases":5,
+                        "activePositiveCases":0,
+                        "curedCases":5,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"kottayam",
+                     "stats":{
+                        "totalPositiveCases":4,
+                        "activePositiveCases":1,
+                        "curedCases":3,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"wayanad",
+                     "stats":{
+                        "totalPositiveCases":3,
+                        "activePositiveCases":1,
+                        "curedCases":2,
+                        "deathCases":0
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-LA",
+               "stats":{
+                  "totalPositiveCases":18,
+                  "activePositiveCases":4,
+                  "curedCases":14,
+                  "deathCases":0,
+                  "totalTestsConducted":0
+               },
+               "districts":[
+                  {
+                     "code":"kargil",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"leh__(ladakh)",
+                     "stats":{
+                        "totalPositiveCases":14
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-MP",
+               "stats":{
+                  "totalPositiveCases":1592,
+                  "activePositiveCases":1364,
+                  "curedCases":148,
+                  "deathCases":80,
+                  "totalTestsConducted":27661
+               },
+               "districts":[
+                  {
+                     "code":"agar",
+                     "stats":{
+                        "totalPositiveCases":8
+                     }
+                  },
+                  {
+                     "code":"alirajpur",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"barwani",
+                     "stats":{
+                        "totalPositiveCases":24
+                     }
+                  },
+                  {
+                     "code":"betul",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"bhopal",
+                     "stats":{
+                        "totalPositiveCases":277
+                     }
+                  },
+                  {
+                     "code":"chindwara",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"dewas",
+                     "stats":{
+                        "totalPositiveCases":18
+                     }
+                  },
+                  {
+                     "code":"dhaar",
+                     "stats":{
+                        "totalPositiveCases":41
+                     }
+                  },
+                  {
+                     "code":"dindori",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"gwalior",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"hoshangabad",
+                     "stats":{
+                        "totalPositiveCases":25
+                     }
+                  },
+                  {
+                     "code":"indore",
+                     "stats":{
+                        "totalPositiveCases":915
+                     }
+                  },
+                  {
+                     "code":"jabalpur",
+                     "stats":{
+                        "totalPositiveCases":25
+                     }
+                  },
+                  {
+                     "code":"khandwa_(east_nimar)",
+                     "stats":{
+                        "totalPositiveCases":32
+                     }
+                  },
+                  {
+                     "code":"khargon",
+                     "stats":{
+                        "totalPositiveCases":41
+                     }
+                  },
+                  {
+                     "code":"mandsaur",
+                     "stats":{
+                        "totalPositiveCases":9
+                     }
+                  },
+                  {
+                     "code":"morena",
+                     "stats":{
+                        "totalPositiveCases":13
+                     }
+                  },
+                  {
+                     "code":"raisen",
+                     "stats":{
+                        "totalPositiveCases":29
+                     }
+                  },
+                  {
+                     "code":"rajgarh",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"ratlam",
+                     "stats":{
+                        "totalPositiveCases":13
+                     }
+                  },
+                  {
+                     "code":"sagar",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"satna",
+                     "stats":{
+                        "totalPositiveCases":0
+                     }
+                  },
+                  {
+                     "code":"shajapur",
+                     "stats":{
+                        "totalPositiveCases":6
+                     }
+                  },
+                  {
+                     "code":"sheopur-kalan",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"shivpuri",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"tikamgarh",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"ujjain",
+                     "stats":{
+                        "totalPositiveCases":29
+                     }
+                  },
+                  {
+                     "code":"vidisha",
+                     "stats":{
+                        "totalPositiveCases":13
+                     }
+                  },
+                  {
+                     "code":"",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-MH",
+               "stats":{
+                  "totalPositiveCases":5221,
+                  "activePositiveCases":4248,
+                  "curedCases":722,
+                  "deathCases":251,
+                  "totalTestsConducted":75838
+               },
+               "districts":[
+                  {
+                     "code":"mumbai",
+                     "stats":{
+                        "totalPositiveCases":3451,
+                        "activePositiveCases":2858,
+                        "curedCases":442,
+                        "deathCases":151
+                     }
+                  },
+                  {
+                     "code":"pune",
+                     "stats":{
+                        "totalPositiveCases":716,
+                        "activePositiveCases":524,
+                        "curedCases":137,
+                        "deathCases":55
+                     }
+                  },
+                  {
+                     "code":"thane",
+                     "stats":{
+                        "totalPositiveCases":447,
+                        "activePositiveCases":404,
+                        "curedCases":30,
+                        "deathCases":13
+                     }
+                  },
+                  {
+                     "code":"palghar",
+                     "stats":{
+                        "totalPositiveCases":129,
+                        "activePositiveCases":117,
+                        "curedCases":8,
+                        "deathCases":4
+                     }
+                  },
+                  {
+                     "code":"nashik",
+                     "stats":{
+                        "totalPositiveCases":95,
+                        "activePositiveCases":85,
+                        "curedCases":2,
+                        "deathCases":8
+                     }
+                  },
+                  {
+                     "code":"nagpur",
+                     "stats":{
+                        "totalPositiveCases":79,
+                        "activePositiveCases":66,
+                        "curedCases":12,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"raigad",
+                     "stats":{
+                        "totalPositiveCases":50,
+                        "activePositiveCases":45,
+                        "curedCases":4,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"aurangabad",
+                     "stats":{
+                        "totalPositiveCases":35,
+                        "activePositiveCases":18,
+                        "curedCases":14,
+                        "deathCases":3
+                     }
+                  },
+                  {
+                     "code":"ahmadnagar",
+                     "stats":{
+                        "totalPositiveCases":29,
+                        "activePositiveCases":16,
+                        "curedCases":11,
+                        "deathCases":2
+                     }
+                  },
+                  {
+                     "code":"sangli",
+                     "stats":{
+                        "totalPositiveCases":27,
+                        "activePositiveCases":0,
+                        "curedCases":26,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"solapur",
+                     "stats":{
+                        "totalPositiveCases":25,
+                        "activePositiveCases":23,
+                        "curedCases":0,
+                        "deathCases":2
+                     }
+                  },
+                  {
+                     "code":"buldhana",
+                     "stats":{
+                        "totalPositiveCases":21,
+                        "activePositiveCases":12,
+                        "curedCases":8,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"akola",
+                     "stats":{
+                        "totalPositiveCases":16,
+                        "activePositiveCases":15,
+                        "curedCases":0,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"yavatmal",
+                     "stats":{
+                        "totalPositiveCases":16,
+                        "activePositiveCases":9,
+                        "curedCases":7,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"other_states",
+                     "stats":{
+                        "totalPositiveCases":15,
+                        "activePositiveCases":13,
+                        "curedCases":0,
+                        "deathCases":2
+                     }
+                  },
+                  {
+                     "code":"satara",
+                     "stats":{
+                        "totalPositiveCases":13,
+                        "activePositiveCases":8,
+                        "curedCases":3,
+                        "deathCases":2
+                     }
+                  },
+                  {
+                     "code":"kolhapur",
+                     "stats":{
+                        "totalPositiveCases":9,
+                        "activePositiveCases":7,
+                        "curedCases":2,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"ratnagiri",
+                     "stats":{
+                        "totalPositiveCases":8,
+                        "activePositiveCases":6,
+                        "curedCases":1,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"latur",
+                     "stats":{
+                        "totalPositiveCases":8,
+                        "activePositiveCases":0,
+                        "curedCases":8,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"amravati",
+                     "stats":{
+                        "totalPositiveCases":6,
+                        "activePositiveCases":5,
+                        "curedCases":0,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"dhule",
+                     "stats":{
+                        "totalPositiveCases":4,
+                        "activePositiveCases":3,
+                        "curedCases":0,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"nandurbar",
+                     "stats":{
+                        "totalPositiveCases":4,
+                        "activePositiveCases":4,
+                        "curedCases":0,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"jalgaon",
+                     "stats":{
+                        "totalPositiveCases":3,
+                        "activePositiveCases":1,
+                        "curedCases":1,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"osmanabad",
+                     "stats":{
+                        "totalPositiveCases":3,
+                        "activePositiveCases":0,
+                        "curedCases":3,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"chandrapur",
+                     "stats":{
+                        "totalPositiveCases":2,
+                        "activePositiveCases":2,
+                        "curedCases":0,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"sindhudurg",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":0,
+                        "curedCases":1,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"jalna",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":1,
+                        "curedCases":0,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"hingoli",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":0,
+                        "curedCases":1,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"parbhani",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":1,
+                        "curedCases":0,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"beed",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":1,
+                        "curedCases":0,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"washim",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":1,
+                        "curedCases":0,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"gondia",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":0,
+                        "curedCases":1,
+                        "deathCases":0
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-MN",
+               "stats":{
+                  "totalPositiveCases":2,
+                  "activePositiveCases":0,
+                  "curedCases":2,
+                  "deathCases":0,
+                  "totalTestsConducted":0
+               },
+               "districts":[
+                  {
+                     "code":"imphal_west",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"thoubal",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-ML",
+               "stats":{
+                  "totalPositiveCases":12,
+                  "activePositiveCases":11,
+                  "curedCases":0,
+                  "deathCases":1,
+                  "totalTestsConducted":0
+               },
+               "districts":[
+                  {
+                     "code":"east_khasi_hills",
+                     "stats":{
+                        "totalPositiveCases":11
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-MZ",
+               "stats":{
+                  "totalPositiveCases":1,
+                  "activePositiveCases":1,
+                  "curedCases":0,
+                  "deathCases":0,
+                  "totalTestsConducted":132
+               },
+               "districts":[
+                  {
+                     "code":"aizwal_west",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-OR",
+               "stats":{
+                  "totalPositiveCases":82,
+                  "activePositiveCases":51,
+                  "curedCases":30,
+                  "deathCases":1,
+                  "totalTestsConducted":16609
+               },
+               "districts":[
+                  {
+                     "code":"balasore",
+                     "stats":{
+                        "totalPositiveCases":8,
+                        "activePositiveCases":8,
+                        "curedCases":0,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"bhadrak",
+                     "stats":{
+                        "totalPositiveCases":11,
+                        "activePositiveCases":9,
+                        "curedCases":2,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"cuttack",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":0,
+                        "curedCases":1,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"dhenkanal",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":0,
+                        "curedCases":1,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"jajapur",
+                     "stats":{
+                        "totalPositiveCases":8,
+                        "activePositiveCases":7,
+                        "curedCases":1,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"kalahandi",
+                     "stats":{
+                        "totalPositiveCases":2,
+                        "activePositiveCases":0,
+                        "curedCases":2,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"kendrapara",
+                     "stats":{
+                        "totalPositiveCases":2,
+                        "activePositiveCases":1,
+                        "curedCases":1,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"khordha",
+                     "stats":{
+                        "totalPositiveCases":46,
+                        "activePositiveCases":24,
+                        "curedCases":21,
+                        "deathCases":1
+                     }
+                  },
+                  {
+                     "code":"puri",
+                     "stats":{
+                        "totalPositiveCases":1,
+                        "activePositiveCases":0,
+                        "curedCases":1,
+                        "deathCases":0
+                     }
+                  },
+                  {
+                     "code":"sundargarh",
+                     "stats":{
+                        "totalPositiveCases":3,
+                        "activePositiveCases":1,
+                        "curedCases":2,
+                        "deathCases":0
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-PY",
+               "stats":{
+                  "totalPositiveCases":7,
+                  "activePositiveCases":4,
+                  "curedCases":3,
+                  "deathCases":0,
+                  "totalTestsConducted":0
+               },
+               "districts":[
+                  {
+                     "code":"mahe",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"pondicherry",
+                     "stats":{
+                        "totalPositiveCases":6
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-PB",
+               "stats":{
+                  "totalPositiveCases":251,
+                  "activePositiveCases":186,
+                  "curedCases":49,
+                  "deathCases":16,
+                  "totalTestsConducted":6797
+               },
+               "districts":[
+                  {
+                     "code":"amritsar",
+                     "stats":{
+                        "totalPositiveCases":11
+                     }
+                  },
+                  {
+                     "code":"barnala",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"faridkot",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"fatehgarh_sahib_(sarhind)",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"firozepur",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"gurdaspur",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"hoshiarpur",
+                     "stats":{
+                        "totalPositiveCases":7
+                     }
+                  },
+                  {
+                     "code":"jalandhar",
+                     "stats":{
+                        "totalPositiveCases":48
+                     }
+                  },
+                  {
+                     "code":"kapurthala",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"ludhiana",
+                     "stats":{
+                        "totalPositiveCases":16
+                     }
+                  },
+                  {
+                     "code":"mansa",
+                     "stats":{
+                        "totalPositiveCases":11
+                     }
+                  },
+                  {
+                     "code":"moga",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"muktsar",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"nawanshahr_(sbs_nagar)",
+                     "stats":{
+                        "totalPositiveCases":19
+                     }
+                  },
+                  {
+                     "code":"pathankot",
+                     "stats":{
+                        "totalPositiveCases":24
+                     }
+                  },
+                  {
+                     "code":"patiala",
+                     "stats":{
+                        "totalPositiveCases":26
+                     }
+                  },
+                  {
+                     "code":"rupnagar",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"sangrur",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"sasnagar",
+                     "stats":{
+                        "totalPositiveCases":61
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-RJ",
+               "stats":{
+                  "totalPositiveCases":1801,
+                  "activePositiveCases":1546,
+                  "curedCases":230,
+                  "deathCases":25,
+                  "totalTestsConducted":61492
+               },
+               "districts":[
+                  {
+                     "code":"ajmer",
+                     "stats":{
+                        "totalPositiveCases":23
+                     }
+                  },
+                  {
+                     "code":"alwar",
+                     "stats":{
+                        "totalPositiveCases":7
+                     }
+                  },
+                  {
+                     "code":"banswara",
+                     "stats":{
+                        "totalPositiveCases":60
+                     }
+                  },
+                  {
+                     "code":"barmer",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"bharatpur",
+                     "stats":{
+                        "totalPositiveCases":102
+                     }
+                  },
+                  {
+                     "code":"bhilwara",
+                     "stats":{
+                        "totalPositiveCases":28
+                     }
+                  },
+                  {
+                     "code":"bikaner",
+                     "stats":{
+                        "totalPositiveCases":35
+                     }
+                  },
+                  {
+                     "code":"churu",
+                     "stats":{
+                        "totalPositiveCases":14
+                     }
+                  },
+                  {
+                     "code":"dausa",
+                     "stats":{
+                        "totalPositiveCases":13
+                     }
+                  },
+                  {
+                     "code":"dholpur",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"dungarpur",
+                     "stats":{
+                        "totalPositiveCases":5
+                     }
+                  },
+                  {
+                     "code":"hanumangarh",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"jaipur",
+                     "stats":{
+                        "totalPositiveCases":537
+                     }
+                  },
+                  {
+                     "code":"jaisalmer",
+                     "stats":{
+                        "totalPositiveCases":32
+                     }
+                  },
+                  {
+                     "code":"jhalawar",
+                     "stats":{
+                        "totalPositiveCases":20
+                     }
+                  },
+                  {
+                     "code":"jhunjhunu",
+                     "stats":{
+                        "totalPositiveCases":37
+                     }
+                  },
+                  {
+                     "code":"jodhpur",
+                     "stats":{
+                        "totalPositiveCases":228
+                     }
+                  },
+                  {
+                     "code":"karauli",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"kota",
+                     "stats":{
+                        "totalPositiveCases":99
+                     }
+                  },
+                  {
+                     "code":"nagaur",
+                     "stats":{
+                        "totalPositiveCases":58
+                     }
+                  },
+                  {
+                     "code":"pali",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"pratapgarh",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"sawai_madhopur",
+                     "stats":{
+                        "totalPositiveCases":5
+                     }
+                  },
+                  {
+                     "code":"sikar",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"tonk",
+                     "stats":{
+                        "totalPositiveCases":95
+                     }
+                  },
+                  {
+                     "code":"udaipur",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"iran_evacuees",
+                     "stats":{
+                        "totalPositiveCases":60
+                     }
+                  },
+                  {
+                     "code":"",
+                     "stats":{
+                        "totalPositiveCases":100
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-TN",
+               "stats":{
+                  "totalPositiveCases":1596,
+                  "activePositiveCases":943,
+                  "curedCases":635,
+                  "deathCases":18,
+                  "totalTestsConducted":53045
+               },
+               "districts":[
+                  {
+                     "code":"ariyalur",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"chengalpattu",
+                     "stats":{
+                        "totalPositiveCases":53
+                     }
+                  },
+                  {
+                     "code":"chennai",
+                     "stats":{
+                        "totalPositiveCases":303
+                     }
+                  },
+                  {
+                     "code":"coimbatore",
+                     "stats":{
+                        "totalPositiveCases":133
+                     }
+                  },
+                  {
+                     "code":"cuddalore",
+                     "stats":{
+                        "totalPositiveCases":26
+                     }
+                  },
+                  {
+                     "code":"dindigul",
+                     "stats":{
+                        "totalPositiveCases":76
+                     }
+                  },
+                  {
+                     "code":"erode",
+                     "stats":{
+                        "totalPositiveCases":70
+                     }
+                  },
+                  {
+                     "code":"kalllakurichi",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"kancheepuram",
+                     "stats":{
+                        "totalPositiveCases":9
+                     }
+                  },
+                  {
+                     "code":"karur",
+                     "stats":{
+                        "totalPositiveCases":42
+                     }
+                  },
+                  {
+                     "code":"madurai",
+                     "stats":{
+                        "totalPositiveCases":46
+                     }
+                  },
+                  {
+                     "code":"nagapattinam",
+                     "stats":{
+                        "totalPositiveCases":44
+                     }
+                  },
+                  {
+                     "code":"nagerkoil_(kanyakumari)",
+                     "stats":{
+                        "totalPositiveCases":16
+                     }
+                  },
+                  {
+                     "code":"namakkal",
+                     "stats":{
+                        "totalPositiveCases":50
+                     }
+                  },
+                  {
+                     "code":"perambalur",
+                     "stats":{
+                        "totalPositiveCases":5
+                     }
+                  },
+                  {
+                     "code":"pudukottai",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"ramanathapuram",
+                     "stats":{
+                        "totalPositiveCases":11
+                     }
+                  },
+                  {
+                     "code":"ranipet",
+                     "stats":{
+                        "totalPositiveCases":39
+                     }
+                  },
+                  {
+                     "code":"salem",
+                     "stats":{
+                        "totalPositiveCases":24
+                     }
+                  },
+                  {
+                     "code":"sivagangai",
+                     "stats":{
+                        "totalPositiveCases":12
+                     }
+                  },
+                  {
+                     "code":"tenkasi",
+                     "stats":{
+                        "totalPositiveCases":26
+                     }
+                  },
+                  {
+                     "code":"thanjavur",
+                     "stats":{
+                        "totalPositiveCases":46
+                     }
+                  },
+                  {
+                     "code":"theni",
+                     "stats":{
+                        "totalPositiveCases":43
+                     }
+                  },
+                  {
+                     "code":"thiruvallur",
+                     "stats":{
+                        "totalPositiveCases":48
+                     }
+                  },
+                  {
+                     "code":"thiruvarur",
+                     "stats":{
+                        "totalPositiveCases":27
+                     }
+                  },
+                  {
+                     "code":"thoothukudi",
+                     "stats":{
+                        "totalPositiveCases":27
+                     }
+                  },
+                  {
+                     "code":"tiruchirapalli",
+                     "stats":{
+                        "totalPositiveCases":50
+                     }
+                  },
+                  {
+                     "code":"tirunelveli",
+                     "stats":{
+                        "totalPositiveCases":62
+                     }
+                  },
+                  {
+                     "code":"tirupattur",
+                     "stats":{
+                        "totalPositiveCases":17
+                     }
+                  },
+                  {
+                     "code":"tiruppur",
+                     "stats":{
+                        "totalPositiveCases":109
+                     }
+                  },
+                  {
+                     "code":"tiruvannamalai",
+                     "stats":{
+                        "totalPositiveCases":12
+                     }
+                  },
+                  {
+                     "code":"udagamandalam",
+                     "stats":{
+                        "totalPositiveCases":9
+                     }
+                  },
+                  {
+                     "code":"vellore",
+                     "stats":{
+                        "totalPositiveCases":22
+                     }
+                  },
+                  {
+                     "code":"villupuram",
+                     "stats":{
+                        "totalPositiveCases":36
+                     }
+                  },
+                  {
+                     "code":"virudhunagar",
+                     "stats":{
+                        "totalPositiveCases":19
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-TG",
+               "stats":{
+                  "totalPositiveCases":945,
+                  "activePositiveCases":728,
+                  "curedCases":194,
+                  "deathCases":23,
+                  "totalTestsConducted":0
+               },
+               "districts":[
+                  {
+                     "code":"adilabad",
+                     "stats":{
+                        "totalPositiveCases":19
+                     }
+                  },
+                  {
+                     "code":"asifabad_(komarambhim)",
+                     "stats":{
+                        "totalPositiveCases":5
+                     }
+                  },
+                  {
+                     "code":"bhupalpally_(jayashanker)",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"gadwal_(jogulamba)",
+                     "stats":{
+                        "totalPositiveCases":32
+                     }
+                  },
+                  {
+                     "code":"hyderabad",
+                     "stats":{
+                        "totalPositiveCases":472
+                     }
+                  },
+                  {
+                     "code":"hyderabad_rural_(ranga_reddy)",
+                     "stats":{
+                        "totalPositiveCases":35
+                     }
+                  },
+                  {
+                     "code":"jagityal",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"janagoan",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"kamareddy",
+                     "stats":{
+                        "totalPositiveCases":11
+                     }
+                  },
+                  {
+                     "code":"karimnagar",
+                     "stats":{
+                        "totalPositiveCases":19
+                     }
+                  },
+                  {
+                     "code":"khammam",
+                     "stats":{
+                        "totalPositiveCases":7
+                     }
+                  },
+                  {
+                     "code":"kothagudem_(badadri)",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"mahaboobnagar",
+                     "stats":{
+                        "totalPositiveCases":12
+                     }
+                  },
+                  {
+                     "code":"mahabubabad",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"medak",
+                     "stats":{
+                        "totalPositiveCases":6
+                     }
+                  },
+                  {
+                     "code":"medchal",
+                     "stats":{
+                        "totalPositiveCases":30
+                     }
+                  },
+                  {
+                     "code":"mulugu",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"nagarkurnool",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"nalgonda",
+                     "stats":{
+                        "totalPositiveCases":15
+                     }
+                  },
+                  {
+                     "code":"nirmal",
+                     "stats":{
+                        "totalPositiveCases":18
+                     }
+                  },
+                  {
+                     "code":"nizamabad",
+                     "stats":{
+                        "totalPositiveCases":56
+                     }
+                  },
+                  {
+                     "code":"peddapally",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"sangareddy",
+                     "stats":{
+                        "totalPositiveCases":8
+                     }
+                  },
+                  {
+                     "code":"siddipet",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"siricilla_(rajanna)",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"suryapet",
+                     "stats":{
+                        "totalPositiveCases":75
+                     }
+                  },
+                  {
+                     "code":"vikarabad",
+                     "stats":{
+                        "totalPositiveCases":36
+                     }
+                  },
+                  {
+                     "code":"warangal",
+                     "stats":{
+                        "totalPositiveCases":25
+                     }
+                  },
+                  {
+                     "code":"yadadri",
+                     "stats":{
+                        "totalPositiveCases":15
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-TR",
+               "stats":{
+                  "totalPositiveCases":2,
+                  "activePositiveCases":1,
+                  "curedCases":1,
+                  "deathCases":0,
+                  "totalTestsConducted":762
+               },
+               "districts":[
+                  {
+                     "code":"gomati",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"north_tripura",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-UP",
+               "stats":{
+                  "totalPositiveCases":1412,
+                  "activePositiveCases":1226,
+                  "curedCases":165,
+                  "deathCases":21,
+                  "totalTestsConducted":34326
+               },
+               "districts":[
+                  {
+                     "code":"agra",
+                     "stats":{
+                        "totalPositiveCases":241
+                     }
+                  },
+                  {
+                     "code":"allahabad",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"auraiya",
+                     "stats":{
+                        "totalPositiveCases":7
+                     }
+                  },
+                  {
+                     "code":"azamgarh",
+                     "stats":{
+                        "totalPositiveCases":7
+                     }
+                  },
+                  {
+                     "code":"baghpat",
+                     "stats":{
+                        "totalPositiveCases":15
+                     }
+                  },
+                  {
+                     "code":"banda",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"bara-banki",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"bareilly",
+                     "stats":{
+                        "totalPositiveCases":6
+                     }
+                  },
+                  {
+                     "code":"basti",
+                     "stats":{
+                        "totalPositiveCases":19
+                     }
+                  },
+                  {
+                     "code":"bijnor",
+                     "stats":{
+                        "totalPositiveCases":26
+                     }
+                  },
+                  {
+                     "code":"budaun",
+                     "stats":{
+                        "totalPositiveCases":13
+                     }
+                  },
+                  {
+                     "code":"bulandshahar",
+                     "stats":{
+                        "totalPositiveCases":18
+                     }
+                  },
+                  {
+                     "code":"etah",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"etawah",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"firozabad",
+                     "stats":{
+                        "totalPositiveCases":58
+                     }
+                  },
+                  {
+                     "code":"gautam_budha_nagar",
+                     "stats":{
+                        "totalPositiveCases":98
+                     }
+                  },
+                  {
+                     "code":"ghaziabad",
+                     "stats":{
+                        "totalPositiveCases":41
+                     }
+                  },
+                  {
+                     "code":"ghazipur",
+                     "stats":{
+                        "totalPositiveCases":6
+                     }
+                  },
+                  {
+                     "code":"gonda",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"hardoi",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"hapur",
+                     "stats":{
+                        "totalPositiveCases":17
+                     }
+                  },
+                  {
+                     "code":"hathras",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"jaunpur",
+                     "stats":{
+                        "totalPositiveCases":5
+                     }
+                  },
+                  {
+                     "code":"amroha",
+                     "stats":{
+                        "totalPositiveCases":17
+                     }
+                  },
+                  {
+                     "code":"kannauj",
+                     "stats":{
+                        "totalPositiveCases":6
+                     }
+                  },
+                  {
+                     "code":"kanpur",
+                     "stats":{
+                        "totalPositiveCases":59
+                     }
+                  },
+                  {
+                     "code":"kanshi_ram_nagar_(kasganj)",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"kaushambi",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"lakhimpur_kheri",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"lucknow",
+                     "stats":{
+                        "totalPositiveCases":167
+                     }
+                  },
+                  {
+                     "code":"maharajganj",
+                     "stats":{
+                        "totalPositiveCases":6
+                     }
+                  },
+                  {
+                     "code":"mainpuri",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"mathura",
+                     "stats":{
+                        "totalPositiveCases":6
+                     }
+                  },
+                  {
+                     "code":"mau",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"meerut",
+                     "stats":{
+                        "totalPositiveCases":75
+                     }
+                  },
+                  {
+                     "code":"mirzapur",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"moradabad",
+                     "stats":{
+                        "totalPositiveCases":58
+                     }
+                  },
+                  {
+                     "code":"muzaffar_nagar",
+                     "stats":{
+                        "totalPositiveCases":5
+                     }
+                  },
+                  {
+                     "code":"sambhal",
+                     "stats":{
+                        "totalPositiveCases":7
+                     }
+                  },
+                  {
+                     "code":"pilibhit",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"pratapgarh",
+                     "stats":{
+                        "totalPositiveCases":6
+                     }
+                  },
+                  {
+                     "code":"rae-bareilly",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"rampur",
+                     "stats":{
+                        "totalPositiveCases":15
+                     }
+                  },
+                  {
+                     "code":"saharanpur",
+                     "stats":{
+                        "totalPositiveCases":72
+                     }
+                  },
+                  {
+                     "code":"sant_kabir_nagar",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"sant_ravi_das_nagar_(bhadoi)",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"shahjahanpur",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"shamli",
+                     "stats":{
+                        "totalPositiveCases":26
+                     }
+                  },
+                  {
+                     "code":"sitapur",
+                     "stats":{
+                        "totalPositiveCases":17
+                     }
+                  },
+                  {
+                     "code":"sultanpur",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"unnao",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"varanasi",
+                     "stats":{
+                        "totalPositiveCases":14
+                     }
+                  },
+                  {
+                     "code":"",
+                     "stats":{
+                        "totalPositiveCases":118
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-UT",
+               "stats":{
+                  "totalPositiveCases":46,
+                  "activePositiveCases":27,
+                  "curedCases":19,
+                  "deathCases":0,
+                  "totalTestsConducted":3677
+               },
+               "districts":[
+                  {
+                     "code":"almora",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"dehradun",
+                     "stats":{
+                        "totalPositiveCases":24
+                     }
+                  },
+                  {
+                     "code":"haridwar",
+                     "stats":{
+                        "totalPositiveCases":7
+                     }
+                  },
+                  {
+                     "code":"nainital",
+                     "stats":{
+                        "totalPositiveCases":9
+                     }
+                  },
+                  {
+                     "code":"pauri_garhwal",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"udhamsingh_nagar",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  }
+               ]
+            },
+            {
+               "code":"IN-WB",
+               "stats":{
+                  "totalPositiveCases":423,
+                  "activePositiveCases":335,
+                  "curedCases":73,
+                  "deathCases":15,
+                  "totalTestsConducted":5469
+               },
+               "districts":[
+                  {
+                     "code":"basirhat-hd",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"darjeeling",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"diamond_harbour-hd",
+                     "stats":{
+                        "totalPositiveCases":3
+                     }
+                  },
+                  {
+                     "code":"hooghly",
+                     "stats":{
+                        "totalPositiveCases":12
+                     }
+                  },
+                  {
+                     "code":"howrah",
+                     "stats":{
+                        "totalPositiveCases":79
+                     }
+                  },
+                  {
+                     "code":"jalpaiguri",
+                     "stats":{
+                        "totalPositiveCases":5
+                     }
+                  },
+                  {
+                     "code":"kalimpomg",
+                     "stats":{
+                        "totalPositiveCases":7
+                     }
+                  },
+                  {
+                     "code":"kolkata",
+                     "stats":{
+                        "totalPositiveCases":184
+                     }
+                  },
+                  {
+                     "code":"murshidabad",
+                     "stats":{
+                        "totalPositiveCases":2
+                     }
+                  },
+                  {
+                     "code":"nadia",
+                     "stats":{
+                        "totalPositiveCases":6
+                     }
+                  },
+                  {
+                     "code":"nandigram-hd",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"north_24_parganas",
+                     "stats":{
+                        "totalPositiveCases":46
+                     }
+                  },
+                  {
+                     "code":"paschim_burdwan",
+                     "stats":{
+                        "totalPositiveCases":7
+                     }
+                  },
+                  {
+                     "code":"paschim_mednipur",
+                     "stats":{
+                        "totalPositiveCases":4
+                     }
+                  },
+                  {
+                     "code":"purba_burdwan",
+                     "stats":{
+                        "totalPositiveCases":1
+                     }
+                  },
+                  {
+                     "code":"purba_mednipur",
+                     "stats":{
+                        "totalPositiveCases":21
+                     }
+                  },
+                  {
+                     "code":"south_24_parganas",
+                     "stats":{
+                        "totalPositiveCases":9
+                     }
+                  }
+               ]
             }
-        ]
-    }
+         ]
+      }
+   ]
 }
 ```
