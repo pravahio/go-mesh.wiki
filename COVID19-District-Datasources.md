@@ -6,4 +6,6 @@
 |Andra Pradesh| [Dashboard](http://hmfw.ap.gov.in/covid_dashboard.aspx)|Yes|
 |Gujarat| [Dashboard](https://gujcovid19.gujarat.gov.in/)|Yes|
 |Odisha| [Dashboard](https://statedashboard.odisha.gov.in/ajax/districtSummary)|Yes|
+|Nagaland| [Dashboard](https://covid19.nagaland.gov.in/health-main) | No |
 |Others|[PDF](https://www.mohfw.gov.in/pdf/DistrictWiseList354.pdf)|Yes|
+
