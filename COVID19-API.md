@@ -14,7 +14,7 @@ Free API Key: `1cDpdkE2Qvq26OvUAxkXswmHcXEPUBS6Wcig6ERQvPrQ`
 
 [District data source](https://github.com/pravahio/go-mesh/wiki/COVID19-District-Datasources)
 
-#### **Support us by starring this repo**
+#### **Support us by hitting the star button 🌟**
 
 ## Getting historical data
 ```py
