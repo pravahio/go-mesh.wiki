@@ -21,6 +21,24 @@ Channel: `/PublicBus`
 
 Output: `FeedMessage` with `VehiclePosition` as defined in [GTFS-Realtime](https://github.com/google/transit/blob/master/gtfs-realtime/proto/gtfs-realtime.proto) format.
 
+## Covid19 Cases in India
+Data Standard: [Covid19District.proto](https://github.com/pravahio/protocols/blob/master/protocols/health/Covid19District.proto)
+
+Channel: `/Covid19District`
+
+| GEOSPACE | Country | City | Description |
+|----------|---------|------|-------------|
+|`/in` |India    | | Aggregated data from India and all the states along with data from some districts |
+
+## Hospital Infra Dataset
+Data Standard: [HospitalCapacity.proto](https://github.com/pravahio/protocols/blob/master/protocols/health/HospitalCapacity.proto)
+
+Channel: `/HospitalCapacity`
+
+| GEOSPACE | Country | City | Description |
+|----------|---------|------|-------------|
+|`/in/delhi` |India    | Delhi |  |
+
 
 ## Air Quality
 
