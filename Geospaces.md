@@ -23,6 +23,7 @@ Output: `FeedMessage` with `VehiclePosition` as defined in [GTFS-Realtime](https
 
 ## Covid19 Cases in India
 Data Standard: [Covid19District.proto](https://github.com/pravahio/protocols/blob/master/protocols/health/Covid19District.proto)
+
 [Sample data and example code](https://github.com/pravahio/go-mesh/wiki/COVID19-API)
 
 Channel: `/Covid19District`
